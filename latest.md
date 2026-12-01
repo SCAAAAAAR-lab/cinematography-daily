@@ -1,50 +1,46 @@
 ---
-window_start_utc: 2026-11-29T09:02:18Z
-window_end_utc: 2026-11-30T09:05:40Z
-generated_at_utc: 2026-11-30T09:05:40Z
-report_date: 2026-11-30
-item_count: 0
+window_start_utc: 2026-11-30T09:05:40Z
+window_end_utc: 2026-12-01T09:04:08Z
+generated_at_utc: 2026-12-01T09:04:08Z
+report_date: 2026-12-01
+item_count: 1
 ---
-# 电影摄影日报｜2026-11-30
+# 电影摄影日报｜2026-12-01
 
-采集窗口：2026-11-29 09:02:18 UTC 至 2026-11-30 09:05:40 UTC。
+采集窗口：2026-11-30 09:05:40 UTC 至 2026-12-01 09:04:08 UTC。
 
-本轮没有完成“窗口内发布日期与原文内容均核验”的新增条目。以下是待核验线索和访问限制，不表示全网没有更新。不用旧闻、促销或搜索摘要凑数。
+本期1条行业报道。没有确认窗口内适合收录的器材发布或独立测试，不强行配额。
 
-## 摄影采访与创作幕后
+## 行业与摄影创作交流
 
-ASC 搜索结果发现两篇标为2026年11月29日的报道，但打开原文均返回 DisabledError，未据摘要整理具体拍摄方法：
+### Matthew Libatique 获马略卡电影节摄影荣誉
 
-- Inside the ASC's October 2026 Master Class  
-  https://theasc.com/news/inside-asc-october-2026-master-class/
-- Hoyte van Hoytema Brings 'Odyssey' Gear to ASC Master Class  
-  https://theasc.com/news/hoyte-van-hoytema-asc-october-master-class/
+- **英文原题：** Matthew Libatique, ASC, LPS Honored at Evolution Mallorca
+- **来源：** American Cinematographer / ASC Staff
+- **原始发布日期：** 2026年11月30日。原文未列时刻和时区；按页面日期收录，窗口开始当天的精确边界仍有不确定性。
+- **原文链接：** https://theasc.com/news/libatique-evolution-mallorca-2026/
+- **中文摘要：** Libatique获得电影节的Cinematography Icon Award。活动包含职业回顾、演员与摄影师的信任关系讨论，以及《黑天鹅》放映后问答。报道在本窗口新发布，但活动实际举行于10月28日至11月4日，不是今日刚发生的颁奖。
+- **具体方法或技术内容：** 文章仅确认活动涵盖布光工作坊、Artemis平台、虚拟摄影及极端环境拍摄等议题，没有提供可复原的灯位、曝光或技术测试结果。
+- **价值（编辑判断）：** 为摄影与演员协作、预演工具及特殊环境制作提供继续查找完整讲座的入口。
+- **局限：** 本条是活动报道，不是完整采访或独立测试。未获取相关讨论视频的字幕，不将讲座主题扩写为嘉宾已经提出的具体拍法。
 
-两者涉及十月活动的后续报道，不能当作活动当天的新事件。尚未确认精确发布时间是否位于增量窗口。
+## 技术测试与器材
 
-## 技术与行业候选
-
-已打开 CineD 原文：**David Fincher Explains AI Use in Cliff Booth – Re-Lipped Takes and a Future Where Only the Master Is Shot**  
-https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/
-
-中文线索标题：芬奇谈《Cliff Booth》的AI后期应用与拍摄设想。
-
-页面署名 Nino Leitner，日期仅显示 Yesterday；本次访问对应约2026年11月29日，缺少精确时间与时区，未确认窗口归属。文章属于对导演说法的报道，不是独立性能测试；不将未来流程设想视为已完成的全片拍法。暂不列正式精选，不补写参数。
+未确认可靠新增。检索出现的DJI停止支持消息发表于窗口之前；不能仅因生效日为12月1日便作为新发布新闻收录。FDTimes的Sony RIALTO 65报告线索缺少本窗口发布日期证据，未纳入。
 
 ## 来源状态与去重
 
 | 来源 | 状态 |
 |---|---|
-| ASC / American Cinematographer | 发现上述新报道候选，正文访问失败 |
-| ASC Clubhouse Conversations | 已打开栏目页，顶部仍为Paper Tiger；根据历史日报记录不重复收录，未把简介当视频文字稿 |
-| Film and Digital Times | 已打开首页及博客索引；未获得足以确认窗口内新增的日期与正文 |
-| CineD | 已打开首页及芬奇报道；相对日期存在窗口边界不确定性。测试汇编、NiSi可变ND等旧条目不重复 |
-| 厂商产品/固件 | 本轮未形成可正式收录的产品候选，未以媒体摘要代替官网核验 |
+| ASC | 已打开Libatique报道，核对页面日期与正文 |
+| ASC Clubhouse Conversations | 已打开栏目，顶部仍为已报道Paper Tiger；其他条目只列月份，未确认窗口内新发布 |
+| FDTimes | 已打开博客索引，顶部可读日期为11月24日，窗口外 |
+| CineD | 已打开首页，顶部出现MZed促销延期，未作为摄影技术新增收录；相对日期不当作精确时间 |
+| 厂商官网 | 无形成正式精选的产品候选，本期不发布未经官网核验的参数或固件消息 |
 
-本轮检索范围有限，来源失败或日期不明的候选留待后续核验。待核验链接不计入“已报道原文链接”，避免阻止后续首次正式报道。
+已对照最新日报与首页历史记录，未重复收录此前Ben Davis采访、Paper Tiger及技术汇编。来源检索有限，不代表全网没有更新。
 
 ## 已报道原文链接
-
-本期无正式新增。
+- https://theasc.com/news/libatique-evolution-mallorca-2026/
 
 [返回首页](../README.md)
