@@ -1,57 +1,72 @@
 ---
-window_start_utc: 2026-12-01T09:04:08Z
-window_end_utc: 2026-12-02T09:00:35Z
-generated_at_utc: 2026-12-02T09:00:35Z
-report_date: 2026-12-02
-item_count: 2
+window_start_utc: 2026-12-02T09:00:35Z
+window_end_utc: 2026-12-03T08:57:03Z
+generated_at_utc: 2026-12-03T09:03:24Z
+report_date: 2026-12-03
+item_count: 5
 ---
-# 电影摄影日报｜2026-12-02
+# 电影摄影日报｜2026-12-03
 
-采集窗口：2026-12-01 09:04:08 UTC 至 2026-12-02 09:00:35 UTC。
+采集窗口为 2026-12-02 09:00:35 至 2026-12-03 08:57:03 UTC。共5条。仅标12月2日的文章按页面日期收录，起始日的具体时刻及时区存在不确定性。
 
-本期2条，涵盖山地摄影访谈入口和摄影教学幕后。两篇原文均标12月1日、未标时刻与时区，按页面日期收录；窗口开始当天的精确时间边界仍有不确定性。
+## 《电车行动》用地方电视原始素材重构纪录片
 
-## 摄影采访与创作幕后
+- **地区** 法国
+- **原题** « Opération tramway » de Mehdi Benallal : « Le film est aussi une réflexion sur la fabrication des images »
+- **来源与原始日期** CNC，2026年12月2日
+- **原文** https://www.cnc.fr/cinema/actualites/operation-tramway--de-mehdi-benallal---le-film-est-aussi-une-reflexion-sur-la-fabrication-des-images_2711751
+- **摘要与具体方法或变化** 导演从约30小时地方电视报道和原始素材中重构电车建设与居民生活。团队重新数字化素材，再混音和调色，保留部分噪声与失真。导演试过 AI 增强，最终采用调色后的原始影像。
+- **价值与局限** 适合参考档案影像如何在大银幕可读性与素材质感之间取舍。访谈未列扫描设备、分辨率和调色参数。
 
-### Tenzing 山地摄影 从实景勘察到特效背景素材
-- **英文原题：** Clubhouse Conversations — ‘Tenzing’
-- **来源：** ASC Clubhouse Conversations
-- **原始日期：** 2026-12-01
-- **原文链接：** https://theasc.com/video/clubhouse-conversations-tenzing/
-- **中文摘要：** Stefan Duscio与Ari Wegner对谈。公开简介介绍剧组选择真实山地，并以新西兰南阿尔卑斯山代替珠峰部分场景。
-- **具体方法：** 简介列出用Unreal Engine规划段落、在冰隙边缘搭绞盘驱动摇臂、在有限日照与直升机运输条件下工作；主拍后赴珠峰大本营拍背景素材，与新西兰影像合成。
-- **价值（编辑判断）：** 展示实景、预演与VFX可以配合，而非必须二选一；适合继续研究高山摄影的规划与素材分工。
-- **局限：** 仅据已打开的官方文字简介整理，未取得视频字幕或全文。未补写机型、镜头、灯位、安全参数或绞盘规格。这是新访谈发布页，不是宣布拍摄刚刚发生。
+## 《Du fioul dans les artères》把分散实景拼成共同空间
 
-## 行业与技术教育
+- **地区** 法国
+- **原题** « Du fioul dans les artères », un premier film né sur les routes et parkings des Hauts-de-France
+- **来源与原始日期** CNC，2026年12月2日
+- **原文** https://www.cnc.fr/cinema/actualites/du-fioul-dans-les-arteres--un-premier-film-ne-sur-les-routes-et-parkings-des-hautsdefrance_2711635
+- **摘要与具体方法或变化** 摄制组实拍北法加油站、货柜仓库和卡车停车场，也以一所学校扮演企业办公室。相隔约50公里的办公室与停车场通过剪辑和调色组成同一空间。
+- **价值与局限** 展示勘景、场地许可与后期连续性如何一起规划。原文没有给出镜头与布光配置。
 
-### 塔林摄影工作坊 以相同走位探索不同灯光方案
-- **英文原题：** ASC Members Mentor Cinematographers for Tallinn Black Nights Film Festival Workshop
-- **来源：** American Cinematographer / Hunter Cibula
-- **原始日期：** 2026-12-01
-- **原文链接：** https://theasc.com/news/tallinn-black-nights-film-festival-2026-workshop/
-- **中文摘要：** 报道两周的Frame Within a Frame项目，导师包括Julio Macat、Dan Laustsen及Roberto Schaefer等，连接创作讨论与实操。
-- **具体方法：** Philippe Ros围绕同一个人物调度，与参与者逐一设计LED灯光方案及变化提示；其他讲座涉及演员关系、镜头选择和影片工作流程。
-- **价值（编辑判断）：** 固定走位、改变灯光有利于比较不同照明意图，可以转化为自己的测试练习。
-- **局限：** 属于新发布的活动回顾，非活动今日举行；没有完整教学记录或具体灯具与曝光数据。报道作者没有参加赫尔辛基第二周，其相关内容来自导师反馈。
+## 明基 PV2750U 后期显示器在国内发售
 
-## 产品与独立测试
+- **地区** 中国市场
+- **原题** 明基 PV2750U 显示器上市：3D LUT 硬件校色，内置音频 DAC，9999 元
+- **来源与原始日期** IT之家；明基美国官网核对规格，2026年12月2日 17:09（中文报道页面时间）
+- **原文** https://www.ithome.com/1/035/797.htm
+- **摘要与具体方法或变化** 国内发售报道标价9999元。明基官方资料确认27英寸4K、120Hz、IPS Black和16位3D LUT硬件校色。
+- **价值与局限** 可作为剪辑与SDR调色选屏线索。规格来自厂商，本期无独立校色数据。美国官网早在9月10日公布系列，本条新增为国内发售报道。补充核验：https://www.benq.com/en-us/news/monitor/creative-pro-pv3250u-pv2750u-launch.html
 
-本轮未确认满足日期要求的独立测试新增。以下候选暂不计入精选：
-- CineD：Sony BURANO Firmware 4.0 Coming in 2027 – X-OCN ST, Multi Camera System Control, and OpenTrackIO。已打开，页面仅显示Yesterday；不能确认精确发布日期。
-  https://www.cined.com/sony-burano-firmware-4-0-coming-2027-x-ocn-st-multi-camera-system-opentrackio/
-- 已回查Sony官方路线图，列明4.0计划在2027年5月或之后支持X-OCN ST、MCS及OpenTrackIO。官网未给本次变更发布日期，因此不能称为今日新公告或已经可下载。这是厂商计划，不是独立测试，且可能变更。
-  https://pro.sony/ue_US/products/professional-cameras/cinematography-burano-firmware-roadmap
+## 《黑潮》主创回顾渔村创作与演员准备
 
-## 来源与去重记录
-- ASC：两篇原文日期和正文已核对；Tenzing仅用公开简介，未总结未取得的对话。
-- FDTimes：已打开博客索引，顶部仍为11月24日的导演采访，未作为新增。
-- CineD：已打开BURANO报道并回查Sony，因相对日期和官网原始日期不明留作候选。
-- 未重复此前Libatique、Paper Tiger及Ben Davis条目。对照latest与README历史索引；本次候选链接未出现在此前正式条目中。
-- 本轮未遇到上述已打开页面的访问失败；相对日期、视频无字幕及窗口边界的限制如上。检索范围有限，不表示全网无其他新增。
+- **地区** 华语电影／马来西亚
+- **原题** 《黑潮》团队返马宣传 池家庆携金马双奖分享创作初心
+- **来源与原始日期** 访问 The Interview，2026年12月2日
+- **原文** https://theinterview.asia/topic/217281/
+- **摘要与具体方法或变化** 12月1日记者会上，导演回顾把成长渔村写进作品的过程。编导团队做田野调查，演员提前到渔村学习开船和捕虾。报道亦回顾Kartik Vijay获得金马最佳摄影。
+- **价值与局限** 适合观察实地调查与演员训练如何为影像提供真实动作和环境细节。没有摄影指导访谈或机位、灯位资料。
+
+## ARRI 任命美洲区新负责人
+
+- **地区** 国际／美洲
+- **原题** Joyce Bente appointed President & CEO of ARRI Americas Inc.
+- **来源与原始日期** ARRI 官方公告；与 ASC 同题报道合并，2026年12月2日
+- **原文** https://www.arri.com/en/company/press/press-releases-2026/joyce-bente-appointed-president-ceo-of-arri-americas-inc
+- **摘要与具体方法或变化** Joyce Bente将于2027年1月1日接任，驻洛杉矶，负责美洲区摄影机、灯光及数字产品相关业务。
+- **价值与局限** 可跟踪专业设备供应商的区域业务变化。公告范围为人事与交接，未公布产品或固件调整。
+
+## 检索范围与未收录线索
+
+- 法国检索 AFC 与 CNC。AFC 首页无法打开，两篇 CNC 原文可读。
+- 英国检索 British Cinematographer、BSC 与 BFI，并扩查 Screen Daily。《Daylight Rules》和英国剧组匿名通报两篇原文无法读取，未用搜索摘录替代。BFI 与 Film4 短片资助公告原文标12月1日，在窗口前。
+- 中国检索中文专业及行业来源，打开影视工业网与中文发售报道，并对照明基官网。海南影视科技展线索见12月1日媒体稿，电影节官网板块页未提供窗口内发布日期。
+- 国际检索 ASC、Clubhouse Conversations、FDTimes 与 CineD。历史已报道的《Tenzing》访谈不重复。Sigma 官网9月8日已公告85mm镜头上市安排，近期报道不计为首次发布。ASC中一45mm文章无法打开，厂商规格页可读但未标首次公布日期，未选入。本期未核验到可收录的独立器材实测。
 
 ## 已报道原文链接
-- https://theasc.com/video/clubhouse-conversations-tenzing/
-- https://theasc.com/news/tallinn-black-nights-film-festival-2026-workshop/
 
-[返回首页](../README.md)
+- https://www.cnc.fr/cinema/actualites/operation-tramway--de-mehdi-benallal---le-film-est-aussi-une-reflexion-sur-la-fabrication-des-images_2711751
+- https://www.cnc.fr/cinema/actualites/du-fioul-dans-les-arteres--un-premier-film-ne-sur-les-routes-et-parkings-des-hautsdefrance_2711635
+- https://www.ithome.com/1/035/797.htm
+- https://theinterview.asia/topic/217281/
+- https://www.arri.com/en/company/press/press-releases-2026/joyce-bente-appointed-president-ceo-of-arri-americas-inc
+
+[返回首页](README.md)
