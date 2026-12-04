@@ -1,72 +1,65 @@
 ---
-window_start_utc: 2026-12-02T09:00:35Z
-window_end_utc: 2026-12-03T08:57:03Z
-generated_at_utc: 2026-12-03T09:03:24Z
-report_date: 2026-12-03
-item_count: 5
+window_start_utc: 2026-12-03T08:57:03Z
+window_end_utc: 2026-12-04T08:56:52Z
+generated_at_utc: 2026-12-04T08:58:32Z
+report_date: 2026-12-04
+item_count: 2
+recent_context_count: 2
 ---
-# 电影摄影日报｜2026-12-03
+# 电影摄影日报｜2026-12-04
 
-采集窗口为 2026-12-02 09:00:35 至 2026-12-03 08:57:03 UTC。共5条。仅标12月2日的文章按页面日期收录，起始日的具体时刻及时区存在不确定性。
+采集窗口为 2026-12-03T08:57:03Z 至 2026-12-04T08:56:52Z。精选2条，另附2条窗口外近期补充。12月3日两篇原文均未标时刻与时区，按页面日期收录，起始日的具体时间边界仍有不确定性。
 
-## 《电车行动》用地方电视原始素材重构纪录片
+### 《Josephine》用手持与机械感区分人物视角
 
-- **地区** 法国
-- **原题** « Opération tramway » de Mehdi Benallal : « Le film est aussi une réflexion sur la fabrication des images »
-- **来源与原始日期** CNC，2026年12月2日
-- **原文** https://www.cnc.fr/cinema/actualites/operation-tramway--de-mehdi-benallal---le-film-est-aussi-une-reflexion-sur-la-fabrication-des-images_2711751
-- **摘要与具体方法或变化** 导演从约30小时地方电视报道和原始素材中重构电车建设与居民生活。团队重新数字化素材，再混音和调色，保留部分噪声与失真。导演试过 AI 增强，最终采用调色后的原始影像。
-- **价值与局限** 适合参考档案影像如何在大银幕可读性与素材质感之间取舍。访谈未列扫描设备、分辨率和调色参数。
+- **类别与地区** 摄影采访与幕后 · 美国
+- **原题** Clubhouse Conversations — ‘Josephine’
+- **来源及日期** ASC Clubhouse Conversations，2026年12月3日
+- **摘要与方法** Greta Zozula 用背包和吊带支撑手持机位跟随小演员，在施害者出现时让摄影机显得僵硬，餐桌场面以单镜头呈现。剧组利用旧金山强烈日光加强环境的疏离感，并在实景法庭天花板架设管灯。
+- **价值与局限** 可参考如何用机位运动和光线区分角色所见与主观感受。仅据 ASC 公开简介，未取得字幕或文字稿，机位和曝光细节未确认。
+- **原文** https://theasc.com/video/clubhouse-conversations-josephine/
 
-## 《Du fioul dans les artères》把分散实景拼成共同空间
+### 海南影视科技交流活动开放观展报名
 
-- **地区** 法国
-- **原题** « Du fioul dans les artères », un premier film né sur les routes et parkings des Hauts-de-France
-- **来源与原始日期** CNC，2026年12月2日
-- **原文** https://www.cnc.fr/cinema/actualites/du-fioul-dans-les-arteres--un-premier-film-ne-sur-les-routes-et-parkings-des-hautsdefrance_2711635
-- **摘要与具体方法或变化** 摄制组实拍北法加油站、货柜仓库和卡车停车场，也以一所学校扮演企业办公室。相隔约50公里的办公室与停车场通过剪辑和调色组成同一空间。
-- **价值与局限** 展示勘景、场地许可与后期连续性如何一起规划。原文没有给出镜头与布光配置。
+- **类别与地区** 行业 · 中国
+- **原题** 万象入镜·影启未来｜国际影视科创交流活动观展通道开启，免费报名！
+- **来源及日期** 海南岛国际电影节官网，2026年12月3日
+- **摘要与方法** 组委会公布三亚12月5日至8日的观展安排。展区计划提供电影机、镜头、XR 虚拟制作及后期设备实机展示，并设置光学动作捕捉驱动虚拟角色的互动。
+- **价值与局限** 可了解实际涵盖的拍摄流程和设备类别。活动尚未举行，信息属于主办方计划。此前媒体已预告展览，本次新增是官方开放报名。
+- **原文** https://www.hiiff.net/news/20261203-01/
 
-## 明基 PV2750U 后期显示器在国内发售
+## 窗口外近期补充
 
-- **地区** 中国市场
-- **原题** 明基 PV2750U 显示器上市：3D LUT 硬件校色，内置音频 DAC，9999 元
-- **来源与原始日期** IT之家；明基美国官网核对规格，2026年12月2日 17:09（中文报道页面时间）
-- **原文** https://www.ithome.com/1/035/797.htm
-- **摘要与具体方法或变化** 国内发售报道标价9999元。明基官方资料确认27英寸4K、120Hz、IPS Black和16位3D LUT硬件校色。
-- **价值与局限** 可作为剪辑与SDR调色选屏线索。规格来自厂商，本期无独立校色数据。美国官网早在9月10日公布系列，本条新增为国内发售报道。补充核验：https://www.benq.com/en-us/news/monitor/creative-pro-pv3250u-pv2750u-launch.html
+### 富士 X-T6 支持 8K 30p 10 位视频
 
-## 《黑潮》主创回顾渔村创作与演员准备
+- **类别与地区** 器材 · 日本／法国来源
+- **原题** Lancement du FUJIFILM X-T6
+- **来源及日期** 富士胶片法国官网，2026年12月2日
+- **摘要与方法** 官方公告列出约4020万像素背照式传感器、X-Processor 6，以及 8K/30p 4:2:2 10 位录制。
+- **价值与局限** 8K 给二次构图留出空间。规格来自厂商，本期未独立核验滚动快门或长时录制表现。公告早于窗口，列作近期器材补充，不计入新增。
+- **原文** https://www.fujifilm-x.com/fr-fr/news/introducing-fujifilm-x-t6/
 
-- **地区** 华语电影／马来西亚
-- **原题** 《黑潮》团队返马宣传 池家庆携金马双奖分享创作初心
-- **来源与原始日期** 访问 The Interview，2026年12月2日
-- **原文** https://theinterview.asia/topic/217281/
-- **摘要与具体方法或变化** 12月1日记者会上，导演回顾把成长渔村写进作品的过程。编导团队做田野调查，演员提前到渔村学习开船和捕虾。报道亦回顾Kartik Vijay获得金马最佳摄影。
-- **价值与局限** 适合观察实地调查与演员训练如何为影像提供真实动作和环境细节。没有摄影指导访谈或机位、灯位资料。
+### Mark Milsome 基金会推出剧组匿名通报表
 
-## ARRI 任命美洲区新负责人
+- **类别与地区** 行业 · 英国
+- **原题** MMF launches anonymous reporting initiative for UK film and TV crews
+- **来源及日期** Cinematography World，2026年12月2日
+- **摘要与方法** 基金会收集英国影视剧组从业者关于工作场所行为与安全的经历，称会向 CIISA 分享收集的数据。其 Take 5 倡议包括记录安全简报、划定危险区域和保障换班休息。
+- **价值与局限** 有助了解摄影组可用的反馈渠道及片场安全倡议。属行业举措，无执行效果统计。原文时刻未标且发布日期早于窗口起始日，列作近期行业补充，不计入新增。
+- **原文** https://www.cinematography.world/mmf-launches-anonymous-reporting-initiative-for-uk-film-and-tv-crews/
 
-- **地区** 国际／美洲
-- **原题** Joyce Bente appointed President & CEO of ARRI Americas Inc.
-- **来源与原始日期** ARRI 官方公告；与 ASC 同题报道合并，2026年12月2日
-- **原文** https://www.arri.com/en/company/press/press-releases-2026/joyce-bente-appointed-president-ceo-of-arri-americas-inc
-- **摘要与具体方法或变化** Joyce Bente将于2027年1月1日接任，驻洛杉矶，负责美洲区摄影机、灯光及数字产品相关业务。
-- **价值与局限** 可跟踪专业设备供应商的区域业务变化。公告范围为人事与交接，未公布产品或固件调整。
+## 来源核验
 
-## 检索范围与未收录线索
-
-- 法国检索 AFC 与 CNC。AFC 首页无法打开，两篇 CNC 原文可读。
-- 英国检索 British Cinematographer、BSC 与 BFI，并扩查 Screen Daily。《Daylight Rules》和英国剧组匿名通报两篇原文无法读取，未用搜索摘录替代。BFI 与 Film4 短片资助公告原文标12月1日，在窗口前。
-- 中国检索中文专业及行业来源，打开影视工业网与中文发售报道，并对照明基官网。海南影视科技展线索见12月1日媒体稿，电影节官网板块页未提供窗口内发布日期。
-- 国际检索 ASC、Clubhouse Conversations、FDTimes 与 CineD。历史已报道的《Tenzing》访谈不重复。Sigma 官网9月8日已公告85mm镜头上市安排，近期报道不计为首次发布。ASC中一45mm文章无法打开，厂商规格页可读但未标首次公布日期，未选入。本期未核验到可收录的独立器材实测。
+- 法国检索 AFC、CNC 与法国区厂商公告。AFC 首页无法打开。CNC 12月2日的 Focus London 法文稿与11月27日英文预告属于同一活动，未当新事件收录。12月3日 CNC 可读候选主要为展映和改编项目征集。
+- 英国检索 British Cinematographer、BSC、BFI 并扩查 Cinematography World。英国安全倡议归入窗口外补充。英国题材 Elsinore 的 postPerspective 候选正文无法读取，未用聚合摘要补写摄影方法。
+- 中国检索电影家协会、电影报、影视工业网和官方电影节渠道。海南条目已打开主办方原文，合并早先同题报道。
+- 国际检索 ASC、Clubhouse Conversations、CineD、FDTimes。FDTimes 可读博客顶部仍为11月24日。参照历史归档未重复刊登 Tenzing、塔林工作坊及昨日法国幕后条目。本期未核验到可收录的独立器材实测。
 
 ## 已报道原文链接
 
-- https://www.cnc.fr/cinema/actualites/operation-tramway--de-mehdi-benallal---le-film-est-aussi-une-reflexion-sur-la-fabrication-des-images_2711751
-- https://www.cnc.fr/cinema/actualites/du-fioul-dans-les-arteres--un-premier-film-ne-sur-les-routes-et-parkings-des-hautsdefrance_2711635
-- https://www.ithome.com/1/035/797.htm
-- https://theinterview.asia/topic/217281/
-- https://www.arri.com/en/company/press/press-releases-2026/joyce-bente-appointed-president-ceo-of-arri-americas-inc
+- https://theasc.com/video/clubhouse-conversations-josephine/
+- https://www.hiiff.net/news/20261203-01/
+- https://www.fujifilm-x.com/fr-fr/news/introducing-fujifilm-x-t6/
+- https://www.cinematography.world/mmf-launches-anonymous-reporting-initiative-for-uk-film-and-tv-crews/
 
 [返回首页](README.md)
