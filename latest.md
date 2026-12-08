@@ -1,68 +1,81 @@
 ---
-window_start_utc: 2026-12-06T08:59:52Z
-window_end_utc: 2026-12-07T09:02:38Z
-generated_at_utc: 2026-12-07T09:04:35Z
-report_date: 2026-12-07
-item_count: 4
+window_start_utc: 2026-12-07T09:02:38Z
+window_end_utc: 2026-12-08T09:05:24Z
+generated_at_utc: 2026-12-08T09:07:06Z
+report_date: 2026-12-08
+item_count: 5
 ---
-# 电影摄影日报｜2026-12-07
+# 电影摄影日报｜2026-12-08
 
-采集窗口（UTC）2026-12-06T08:59:52Z 至 2026-12-07T09:02:38Z。本期 4 条。仅显示日期或相对日期的原文无法核定具体时刻。
+采集窗口（UTC）2026-12-07T09:02:38Z 至 2026-12-08T09:05:24Z。本期 5 条。部分原文只显示相对日期，按 12 月 8 日查阅时显示的日期换算，具体时刻未确认。
 
-## 技术与器材
+## 摄影幕后与行业
 
-### IronGlass 扩充 RED P 苏联老镜头改装系列
+### 《Project Hail Mary》把变形镜头转向 90°，为 IMAX 画幅增加高度
 
-- **类别、地区及原语种** 器材 · 乌克兰 · 英文
-- **原题** IronGlass RED P Limited Edition Grows to Six Soviet Lenses – Jupiter-3 50mm T1.6, Helios-40 85mm T1.6 and Tair-11 135mm T2.9
-- **来源和日期** CineD，2026-12-06（原文显示 Yesterday，未标时刻）
-- **摘要与方法** CineD 报道新增 50mm T1.6、85mm T1.6 和 135mm T2.9，采用 MKII PL 电影镜身。报道列出 95mm 前口和统一齿轮位置，便于换镜时沿用遮光斗和跟焦布置。
-- **价值与局限** 老镀膜的暖色与逆光反射是厂商描述。CineD 未实测新镜头对照画面，50mm 的覆盖规格仍待公布。已回查厂商产品页但未能打开，首发时刻及规格未获独立核验，本条按媒体报道日期收录。
-- **原文** https://www.cined.com/ironglass-red-p-limited-edition-jupiter-3-helios-40-tair-11-six-soviet-lenses/
+- **类别、地区及原语种** 摄影幕后与行业 · 美国／国际 · 英文
+- **原题** Golden Globes 2027 Nominations – The Cameras Behind the Best Motion Picture Nominees, From IMAX 65mm to ALEXA 35
+- **来源和日期** CineD，2026-12-07（原页显示 Yesterday）；金球奖官方同日公布提名
+- **摘要与方法** Greig Fraser 使用 ALEXA 65 和 ARRI Rental 定制变形镜头，将镜头旋转 90°，反挤压后把画面扩展到垂直方向，适配 1.43:1 IMAX 画幅，眩光也随之转为纵向。地球回忆段落另用 ARRI 435 对显示器画面再摄影，摄影机快门与屏幕不同步。
+- **价值与局限** 可参考如何用变形方向与再摄影区隔叙事空间。提名来自主办方，拍摄方法来自 CineD 对既有资料的整理。金球奖没有摄影奖项，这些是最佳影片类别提名作品。
+- **原文** https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35/
+- **核对来源** https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/
 
-### Lensrentals 年度数据：佳能 RF 租用量超过索尼 E 卡口
+## 器材与制作流程
 
-- **类别、地区及原语种** 器材租赁 · 美国 · 英文
-- **原题** Lensrentals' Most Rented Gear of 2026 – Canon RF Overtakes Sony E-Mount for the First Time, FX3 Only Cine Camera in the Top 20
-- **来源和日期** CineD，2026-12-06（原文显示 Yesterday）；Lensrentals 原始报告 2026-12-04
-- **摘要与方法** CineD 整理年度租赁数据，原始总榜将 Sony FX3／FX3A 合并列第 9。佳能 RF 与索尼 E 的比较是镜头卡口租用量，涵盖静态摄影与视频用途。
-- **价值与局限** 可观察单一租赁平台的小型机组器材需求。数据受客户结构、库存与榜单口径影响。本期新增是解读，统计原始发布早于窗口。
-- **原文** https://www.cined.com/lensrentals-most-rented-gear-of-2026-canon-rf-overtakes-sony-e-mount-for-the-first-time-fx3-only-cine-camera-in-the-top-20/
-- **补充来源** https://www.lensrentals.com/blog/2026/12/top-products-2026/
+### 徕卡 Q3 43 Monochrom 可拍 8K 黑白视频
 
-## 创作流程与行业新闻
+- **类别、地区及原语种** 摄影器材 · 德国 · 英文
+- **原题** Leica Q3 43 Monochrom Announced – 8K Black-and-White Video, L-Log, 60MP Monochrome Sensor
+- **来源和日期** CineD，2026-12-07（原页显示 Yesterday）
+- **摘要与方法** 约 6000 万像素单色全画幅传感器搭配固定 43mm f/2 镜头。按 CineD 对手册的解读，MOV 支持最高约 30p 的 C8K，L-Log 需搭配 10 位 MOV。单色素材没有可在调色时重新配比的 RGB 通道，拍摄时可用彩色滤镜改变灰阶分离。
+- **价值与局限** 适合预先决定黑白影调的项目。规格来自厂商与说明书，暂无独立动态范围、滚动快门或长时录制实测。
+- **原文** https://www.cined.com/leica-q3-43-monochrom-announced-8k-black-and-white-video-l-log-60mp-monochrome-sensor/
+- **核对来源** https://leica-camera.com/en-int/press/leica-q3-43-monochrom-and-leica-q3-43-monochrom-daniel-arsham-special-edition
 
-### 海南岛国际电影节开幕，首场科创分享讨论真人实拍与 AI 预演
+### SmallRig 为富士 X-T6 推出三点固定兔笼
 
-- **类别、地区及原语种** 创作流程与行业 · 中国 · 中文
-- **原题** 第八届海南岛国际电影节在三亚开幕
-- **来源和日期** 中国新闻网，2026-12-07 05:54（北京时间）；三亚日报首场分享报道发表于 12 月 6 日 09:33（北京时间，窗口外背景）
-- **摘要与方法** 中新网确认电影节于 12 月 6 日晚开幕，并首设影视科技交流系列活动。三亚日报的现场报道补充了此前具体案例。导演程亚楠建议由动作组指导演员先实拍，再用生成工具替换数字角色或环境，供动作设计预演。
-- **价值与局限** 可了解真人表演怎样作为预演输入。具体方法来自演讲者的经验分享，报道没有发布成片对照、成本或工时数据。此前已刊登观展预告，本次新增是开幕实况。
-- **原文** https://www.chinanews.com/cul/2026/12-07/10743952.shtml
-- **补充来源** https://www.sanya.gov.cn/sanyasite/syyw/202612/50babc31e3fa4e05bfb61e519a56c235.shtml
+- **类别、地区及原语种** 摄影配件 · 中国品牌 · 英文
+- **原题** SmallRig Cage Kit for FUJIFILM X-T6 Introduced – Three-Point Lock, HawkLock NATO Rails, Arca-Type Base
+- **来源和日期** CineD，2026-12-07（原页显示 Yesterday）；官网商品页未标发布日期
+- **摘要与方法** 底部螺丝与两侧定位块形成三点固定，机顶和侧边有 HawkLock NATO 快拆导轨，底座集成 Arca 型快装板。基础套装另有顶把和 HDMI 夹。
+- **价值与局限** 便于小型机组搭建外接监看并切换手持、脚架或稳定器。为附件发布，和此前富士机身发布是两项消息。预购页面未给发货日期，未独立测量装配间隙或载荷。
+- **原文** https://www.cined.com/smallrig-cage-kit-for-fujifilm-x-t6-introduced-three-point-lock-hawklock-nato-rails-arca-type-base/
+- **核对来源** https://www.smallrig.com/camera-cage-kit-for-fujifilm-x-t6.html
 
-### 英国独立电影奖揭晓，《La Bola Negra》获最佳国际影片
+### Hedge Canopy 用文字描述查找已索引的离线素材
 
-- **类别、地区及原语种** 行业 · 英国 · 英文
-- **原题** I See Buildings Fall Like Lightning wins big at BIFA
-- **来源和日期** Eye For Film，2026-12-07（页面日期，无时刻）
-- **摘要与方法** 颁奖结果显示 Clio Barnard 的《I See Buildings Fall Like Lightning》获最佳英国独立影片和最佳导演等五奖，《La Bola Negra》获最佳国际影片。前者的摄影指导 Simon Tindall 获摄影奖提名，摄影奖得主 André Turpin 已在 11 月公布。
-- **价值与局限** 便于跟踪英国独立电影和前期日报介绍过的 35mm 作品。此为典礼结果，原文未披露拍摄参数或布光。
-- **原文** https://www.eyeforfilm.co.uk/news/2026-12-07-i-see-buildings-fall-like-lightning-wins-big-at-bifa-news-story-by-amber-wilkinson
+- **类别、地区及原语种** 素材管理 · 荷兰 · 英文
+- **原题** Hedge Canopy Released in Early Access – Find Footage by Describing the Shot, Even on Disconnected Drives
+- **来源和日期** CineD，2026-12-07（原页显示 Yesterday）；开发商产品页
+- **摘要与方法** Canopy 27.1 为早期访问版。磁盘先完成索引，之后即使断开连接，也可浏览目录中的缩略图与元数据。本地视觉模型支持按画面描述检索，并可叠加机型或帧率筛选。
+- **价值与局限** 方便 DIT 与剪辑在多块备份盘间定位镜头。实际读取原片仍要连接对应硬盘。暂无共享目录，新增文件需要手动扫描，未独立验证识别准确率。
+- **原文** https://www.cined.com/hedge-canopy-released-in-early-access-find-footage-by-describing-the-shot-even-on-disconnected-drives/
+- **核对来源** https://hedge.co/products/canopy
+
+### INT DCP Baker v2 在 Mac 上直写 EXT3 影院交付盘
+
+- **类别、地区及原语种** 后期交付 · 日本 · 英文
+- **原题** INT DCP Baker v2 Released – Direct EXT3 Writing, Four Drives at Once, Intel Mac Support
+- **来源和日期** CineD，2026-12-07（原页显示 Yesterday）；v2.0.0 已于 11 月初推出
+- **摘要与方法** v2 跳过临时磁盘镜像，直接写入 EXT2/EXT3 并回读校验，单任务可处理至多四个目标盘。Mac 可读的源盘支持并行写入，从 EXT 源盘复制则逐个写。v2.0.3 支持 Intel 与 Apple Silicon Mac。
+- **价值与局限** 可减少交付盘制作时的临时空间占用。本期新增是版本解读。校验验证文件写入，影院端播放兼容性仍需另行测试。
+- **原文** https://www.cined.com/int-dcp-baker-v2-released-direct-ext3-writing-four-drives-at-once-intel-mac-support/
+- **核对来源** https://www.interceptor-inc.com/en/int-dcp-baker-2/
 
 ## 来源核验
 
-- 国际查 ASC、Clubhouse Conversations、Film and Digital Times 和 CineD。CineD 正文已核对。IronGlass 官网具体产品页未能读取。未核验到窗口内独立器材实测或新摄影指导访谈。已报的《Primetime》和 ZR 遥控未重复。
-- 英国查 British Cinematographer、BSC、BFI 并扩查专业媒体。British Cinematographer 的 Camerimage 回顾及 Screen Daily 的 BIFA 正文无法打开，采用可读的 Eye For Film 核对典礼结果。
-- 法国用法语检索 AFC、CNC 并扩查法国和欧洲制作媒体。AFC 未能读取；CNC 可查，本期未核验到合适的法国摄影幕后或技术条目。
-- 中国用中文查中国电影家协会、中国电影报、影视工业网及电影节相关渠道。合并海影节同题报道，区分既往活动预告、当地现场报道与本期的开幕实况。
+- 国际查 ASC、Clubhouse Conversations、Film and Digital Times、CineD。未核验到窗口内新的摄影指导访谈或独立器材实测。CineD 的佳能固件报道指向较早的厂商更新，未列入。
+- 法国用法语查 AFC、CNC 并扩查 TSF 和法国制作媒体。AFC 无法打开。CNC 可读，Focus London 是此前发表的活动预告，TSF 条目发布于 11 月。
+- 英国用英文查 British Cinematographer、BSC、BFI 并扩查专业媒体。British Cinematographer 新闻页无法打开，已发布的 BIFA 结果未重复。
+- 中国用中文查中国电影家协会、中国电影报、影视工业网，以及电影节、地方报道和厂商渠道。三亚科技活动启动报道发布在窗口前，李屏宾大师班命中此前公告。SmallRig 配件以英文原文配合厂商商品页核对。
 
 ## 已报道原文链接
 
-- https://www.cined.com/ironglass-red-p-limited-edition-jupiter-3-helios-40-tair-11-six-soviet-lenses/
-- https://www.cined.com/lensrentals-most-rented-gear-of-2026-canon-rf-overtakes-sony-e-mount-for-the-first-time-fx3-only-cine-camera-in-the-top-20/
-- https://www.chinanews.com/cul/2026/12-07/10743952.shtml
-- https://www.eyeforfilm.co.uk/news/2026-12-07-i-see-buildings-fall-like-lightning-wins-big-at-bifa-news-story-by-amber-wilkinson
+- https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35/
+- https://www.cined.com/leica-q3-43-monochrom-announced-8k-black-and-white-video-l-log-60mp-monochrome-sensor/
+- https://www.cined.com/smallrig-cage-kit-for-fujifilm-x-t6-introduced-three-point-lock-hawklock-nato-rails-arca-type-base/
+- https://www.cined.com/hedge-canopy-released-in-early-access-find-footage-by-describing-the-shot-even-on-disconnected-drives/
+- https://www.cined.com/int-dcp-baker-v2-released-direct-ext3-writing-four-drives-at-once-intel-mac-support/
 
 [返回首页](README.md)
