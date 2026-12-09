@@ -1,81 +1,93 @@
 ---
-window_start_utc: 2026-12-07T09:02:38Z
-window_end_utc: 2026-12-08T09:05:24Z
-generated_at_utc: 2026-12-08T09:07:06Z
-report_date: 2026-12-08
-item_count: 5
+window_start_utc: 2026-12-08T09:05:24Z
+window_end_utc: 2026-12-09T08:58:04Z
+generated_at_utc: 2026-12-09T09:00:18Z
+report_date: 2026-12-09
+item_count: 6
 ---
-# 电影摄影日报｜2026-12-08
+# 电影摄影日报｜2026-12-09
 
-采集窗口（UTC）2026-12-07T09:02:38Z 至 2026-12-08T09:05:24Z。本期 5 条。部分原文只显示相对日期，按 12 月 8 日查阅时显示的日期换算，具体时刻未确认。
+采集窗口（UTC）2026-12-08T09:05:24Z 至 2026-12-09T08:58:04Z。本期 6 条。部分原文仅显示日期或相对日期，具体发布时间未确认。
 
-## 摄影幕后与行业
+## 摄影采访与幕后
 
-### 《Project Hail Mary》把变形镜头转向 90°，为 IMAX 画幅增加高度
+### 《Behemoth!》用预先录好的音乐安排运镜与镜头节奏
 
-- **类别、地区及原语种** 摄影幕后与行业 · 美国／国际 · 英文
-- **原题** Golden Globes 2027 Nominations – The Cameras Behind the Best Motion Picture Nominees, From IMAX 65mm to ALEXA 35
-- **来源和日期** CineD，2026-12-07（原页显示 Yesterday）；金球奖官方同日公布提名
-- **摘要与方法** Greig Fraser 使用 ALEXA 65 和 ARRI Rental 定制变形镜头，将镜头旋转 90°，反挤压后把画面扩展到垂直方向，适配 1.43:1 IMAX 画幅，眩光也随之转为纵向。地球回忆段落另用 ARRI 435 对显示器画面再摄影，摄影机快门与屏幕不同步。
-- **价值与局限** 可参考如何用变形方向与再摄影区隔叙事空间。提名来自主办方，拍摄方法来自 CineD 对既有资料的整理。金球奖没有摄影奖项，这些是最佳影片类别提名作品。
-- **原文** https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35/
-- **核对来源** https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/
+- **类别、地区及原语种** 摄影指导采访 · 美国制作／墨西哥摄影师 · 英文
+- **原题** “Behemoth!” DP Damián García on Letting Music Become the Film’s “Second Script”
+- **来源和日期** The Credits（美国电影协会），2026-12-08，未标时刻
+- **摘要与方法** Damián García 在开拍前就能听到将使用的音乐，并据此拆解演奏场面。钢琴段落只保留两种运动：轨道车极慢地向男主角推进约两米，再从他的主观视角用变焦靠近女孩。乐团现场为避免舞台聚光在脸上形成多重阴影，摄影组另搭了可移动的顶光。
+- **价值与局限** 可参考怎样用音乐决定镜头何时动，并把少见的变焦留给人物视角。依据摄影指导的文字问答，未披露灯具型号、镜头焦距或完整灯位。
+- **原文** https://www.motionpictures.org/2026/12/behemoth-dp-damian-garcia-on-letting-music-become-the-films-second-script/
 
-## 器材与制作流程
+## 器材、技术与制作流程
 
-### 徕卡 Q3 43 Monochrom 可拍 8K 黑白视频
+### 富士 GFX ETERNA 55 固件 1.20 加入多机监看与机内 MXF 回放
 
-- **类别、地区及原语种** 摄影器材 · 德国 · 英文
-- **原题** Leica Q3 43 Monochrom Announced – 8K Black-and-White Video, L-Log, 60MP Monochrome Sensor
-- **来源和日期** CineD，2026-12-07（原页显示 Yesterday）
-- **摘要与方法** 约 6000 万像素单色全画幅传感器搭配固定 43mm f/2 镜头。按 CineD 对手册的解读，MOV 支持最高约 30p 的 C8K，L-Log 需搭配 10 位 MOV。单色素材没有可在调色时重新配比的 RGB 通道，拍摄时可用彩色滤镜改变灰阶分离。
-- **价值与局限** 适合预先决定黑白影调的项目。规格来自厂商与说明书，暂无独立动态范围、滚动快门或长时录制实测。
-- **原文** https://www.cined.com/leica-q3-43-monochrom-announced-8k-black-and-white-video-l-log-60mp-monochrome-sensor/
-- **核对来源** https://leica-camera.com/en-int/press/leica-q3-43-monochrom-and-leica-q3-43-monochrom-daniel-arsham-special-edition
+- **类别、地区及原语种** 摄影机固件 · 日本 · 英文
+- **原题** FUJIFILM GFX ETERNA 55 Firmware 1.20 Released – ETERNA ProRemote App, VF-GFXC2 Viewfinder Support and MXF Playback
+- **来源和日期** 富士官方更新 2026-12-08；CineD 同日解读（原页显示 Yesterday）
+- **摘要与方法** 更新支持 iPhone／iPad 的 ETERNA ProRemote 和 VF-GFXC2 取景器，并允许机内回放项目设置下录制的 MXF 素材。蓝牙简易模式可控最多四台机身但无实时画面；高级多机模式可经 Wi-Fi 或有线网络监看最多四机。
+- **价值与局限** 适合多机位开停机、核查素材和统一设置。功能来自厂商说明，未验证网络监看延时。应用开放时间在厂商材料中说法不一；后续自动 ND 与 LANC 等路线图功能尚未交付。
+- **原文** https://www.cined.com/fujifilm-gfx-eterna-55-firmware-1-20-released-eterna-proremote-app-vf-gfxc2-viewfinder-support-and-mxf-playback/
+- **核对来源** https://www.fujifilm-x.com/en-us/support/download/firmware/cameras/gfx-eterna-55/
 
-### SmallRig 为富士 X-T6 推出三点固定兔笼
+### 传音展示三支镜头轮流共用一块传感器的概念
 
-- **类别、地区及原语种** 摄影配件 · 中国品牌 · 英文
-- **原题** SmallRig Cage Kit for FUJIFILM X-T6 Introduced – Three-Point Lock, HawkLock NATO Rails, Arca-Type Base
-- **来源和日期** CineD，2026-12-07（原页显示 Yesterday）；官网商品页未标发布日期
-- **摘要与方法** 底部螺丝与两侧定位块形成三点固定，机顶和侧边有 HawkLock NATO 快拆导轨，底座集成 Arca 型快装板。基础套装另有顶把和 HDMI 夹。
-- **价值与局限** 便于小型机组搭建外接监看并切换手持、脚架或稳定器。为附件发布，和此前富士机身发布是两项消息。预购页面未给发货日期，未独立测量装配间隙或载荷。
-- **原文** https://www.cined.com/smallrig-cage-kit-for-fujifilm-x-t6-introduced-three-point-lock-hawklock-nato-rails-arca-type-base/
-- **核对来源** https://www.smallrig.com/camera-cage-kit-for-fujifilm-x-t6.html
+- **类别、地区及原语种** 成像技术概念 · 中国品牌 · 英文
+- **原题** TECNO One-Sensor, Full-Focal Architecture Concept – Three Lenses, One 200MP Sensor, Rotating Turntable
+- **来源和日期** CineD，2026-12-08（原页显示 Yesterday）；对照 TECNO 发布稿
+- **摘要与方法** 机械转盘把 15、23、70mm 三种等效焦段依次移到同一枚 2 亿像素传感器前。按厂商描述，广角和主镜头用满感光面积，长焦用四分之一面积输出约 5000 万像素。
+- **价值与局限** 共用传感器有望减轻切换焦段时的色彩差异，实际表现仍需样片验证。属于研发概念，切换速度、视频模式与量产日期未确认。
+- **原文** https://www.cined.com/tecno-one-sensor-full-focal-architecture-concept-three-lenses-one-200mp-sensor-rotating-turntable/
+- **核对来源** https://www.prnewswire.com/news-releases/tecno-showcases-new-optical-concepts-for-the-future-of-mobile-imaging-at-its-future-lens-2026-302955339.html
 
-### Hedge Canopy 用文字描述查找已索引的离线素材
+### OWC 双盘 ThunderBay Dual 把 RAID 与扩展坞接入同一根线
 
-- **类别、地区及原语种** 素材管理 · 荷兰 · 英文
-- **原题** Hedge Canopy Released in Early Access – Find Footage by Describing the Shot, Even on Disconnected Drives
-- **来源和日期** CineD，2026-12-07（原页显示 Yesterday）；开发商产品页
-- **摘要与方法** Canopy 27.1 为早期访问版。磁盘先完成索引，之后即使断开连接，也可浏览目录中的缩略图与元数据。本地视觉模型支持按画面描述检索，并可叠加机型或帧率筛选。
-- **价值与局限** 方便 DIT 与剪辑在多块备份盘间定位镜头。实际读取原片仍要连接对应硬盘。暂无共享目录，新增文件需要手动扫描，未独立验证识别准确率。
-- **原文** https://www.cined.com/hedge-canopy-released-in-early-access-find-footage-by-describing-the-shot-even-on-disconnected-drives/
-- **核对来源** https://hedge.co/products/canopy
+- **类别、地区及原语种** 后期存储 · 美国 · 英文
+- **原题** OWC ThunderBay Dual Introduced – Two-Bay Thunderbolt 5 RAID with HDMI 2.1, 2.5GbE and a Built-In Dock
+- **来源和日期** CineD，2026-12-08（原页显示 Yesterday）；核对 OWC 产品页
+- **摘要与方法** 双盘箱经 Thunderbolt 5 连接电脑，可配置硬件 RAID，并提供 HDMI 2.1、2.5GbE 及下行 Thunderbolt 接口。厂商规格包含 U.2 NVMe 配置，媒体所列峰值约 7,049 MB/s。
+- **价值与局限** 可把剪辑存储、显示和网络集中到同一桌面连接。峰值取决于盘型与配置，未核验持续写入或实际多路素材表现。
+- **原文** https://www.cined.com/owc-thunderbay-dual-introduced-two-bay-thunderbolt-5-raid-hdmi-2-1-2-5gbe-built-in-dock/
+- **核对来源** https://www.owc.com/solutions/thunderbay-dual-thunderbolt-5
 
-### INT DCP Baker v2 在 Mac 上直写 EXT3 影院交付盘
+## 行业新闻
 
-- **类别、地区及原语种** 后期交付 · 日本 · 英文
-- **原题** INT DCP Baker v2 Released – Direct EXT3 Writing, Four Drives at Once, Intel Mac Support
-- **来源和日期** CineD，2026-12-07（原页显示 Yesterday）；v2.0.0 已于 11 月初推出
-- **摘要与方法** v2 跳过临时磁盘镜像，直接写入 EXT2/EXT3 并回读校验，单任务可处理至多四个目标盘。Mac 可读的源盘支持并行写入，从 EXT 源盘复制则逐个写。v2.0.3 支持 Intel 与 Apple Silicon Mac。
-- **价值与局限** 可减少交付盘制作时的临时空间占用。本期新增是版本解读。校验验证文件写入，影院端播放兼容性仍需另行测试。
-- **原文** https://www.cined.com/int-dcp-baker-v2-released-direct-ext3-writing-four-drives-at-once-intel-mac-support/
-- **核对来源** https://www.interceptor-inc.com/en/int-dcp-baker-2/
+### 苏格兰 Stirling Studios 确定优先运营竞标方
+
+- **类别、地区及原语种** 摄影棚与产业 · 英国 · 英文
+- **原题** Troubadour Studios named as preferred bidder to operate Stirling Studios
+- **来源和日期** Cinematography World，2026-12-08；Stirling Council 原始公告 2026-12-07
+- **摘要与方法** 地方议会选定 Troubadour Studios 为首选运营候选方。项目位于 Forthside 原国防部用地，拟将现有场地用于影视制片，运营方还提出投入摄影棚之外的配套设施。
+- **价值与局限** 可关注苏格兰新增的棚拍资源。此为竞标阶段进展，首选资格不等于已签运营协议，未有可核验的灯光、电力或虚拟制片配置。本期收录的是专业媒体跟进。
+- **原文** https://www.cinematography.world/troubadour-studios-named-as-preferred-bidder-to-operate-stirling-studios/
+- **核对来源** https://www.stirling.gov.uk/news/troubadour-studios-named-as-preferred-bidder-to-operate-stirling-studios/
+
+### Panavision 调整亚太与南非摄影器材租赁管理
+
+- **类别、地区及原语种** 器材租赁 · 澳大利亚／南非 · 英文
+- **原题** Panavision appoints new managing directors for Asia Pacific and South Africa rental operations
+- **来源和日期** Panavision 与 Cinematography World，2026-12-08
+- **摘要与方法** Adrian Burger 将由南非调往悉尼负责亚太的摄影机与镜头租赁，Rudi Scheepers 在开普敦接任南非业务。当地业务还包括 Panalux 灯光租赁与 Island Studios 摄影棚。
+- **价值与局限** 对跨地区制片与器材协调有参考价值。公司公告涉及人事安排，未宣布新增器材规格、库存或报价。
+- **原文** https://www.panavision.com/highlights/highlights-detail/panavision-appoints-new-managing-directors-for-asia-pacific-and-south-africa-rental-operations
+- **核对来源** https://www.cinematography.world/panavision-appoints-new-managing-directors-for-asia-pacific-and-south-africa-rental-operations/
 
 ## 来源核验
 
-- 国际查 ASC、Clubhouse Conversations、Film and Digital Times、CineD。未核验到窗口内新的摄影指导访谈或独立器材实测。CineD 的佳能固件报道指向较早的厂商更新，未列入。
-- 法国用法语查 AFC、CNC 并扩查 TSF 和法国制作媒体。AFC 无法打开。CNC 可读，Focus London 是此前发表的活动预告，TSF 条目发布于 11 月。
-- 英国用英文查 British Cinematographer、BSC、BFI 并扩查专业媒体。British Cinematographer 新闻页无法打开，已发布的 BIFA 结果未重复。
-- 中国用中文查中国电影家协会、中国电影报、影视工业网，以及电影节、地方报道和厂商渠道。三亚科技活动启动报道发布在窗口前，李屏宾大师班命中此前公告。SmallRig 配件以英文原文配合厂商商品页核对。
+- 国际查 American Cinematographer、ASC Clubhouse Conversations、Film and Digital Times 与 CineD，并扩查 The Credits。未核验到符合窗口的独立器材实测。Deity 更新安装包日期较早，未作新发布收录。
+- 法国用法语查 AFC、CNC 及法国制作媒体。AFC 无法打开。CNC 可读，Focus London 结果仍为先前预告，未重复刊登。
+- 英国用英文查 British Cinematographer、BSC、BFI 并扩查 Cinematography World 与地方议会。CVP 活动已在前期归档；另一篇摄影指导采访为 12 月 3 日发布。
+- 中国用中文查中国电影家协会、中国电影报、影视工业网，以及电影节和厂商渠道。李屏宾检索结果多为已报道的大师班预告。传音条目依据英文报道与厂商公开稿。
 
 ## 已报道原文链接
 
-- https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35/
-- https://www.cined.com/leica-q3-43-monochrom-announced-8k-black-and-white-video-l-log-60mp-monochrome-sensor/
-- https://www.cined.com/smallrig-cage-kit-for-fujifilm-x-t6-introduced-three-point-lock-hawklock-nato-rails-arca-type-base/
-- https://www.cined.com/hedge-canopy-released-in-early-access-find-footage-by-describing-the-shot-even-on-disconnected-drives/
-- https://www.cined.com/int-dcp-baker-v2-released-direct-ext3-writing-four-drives-at-once-intel-mac-support/
+- https://www.motionpictures.org/2026/12/behemoth-dp-damian-garcia-on-letting-music-become-the-films-second-script/
+- https://www.cined.com/fujifilm-gfx-eterna-55-firmware-1-20-released-eterna-proremote-app-vf-gfxc2-viewfinder-support-and-mxf-playback/
+- https://www.cined.com/tecno-one-sensor-full-focal-architecture-concept-three-lenses-one-200mp-sensor-rotating-turntable/
+- https://www.cined.com/owc-thunderbay-dual-introduced-two-bay-thunderbolt-5-raid-hdmi-2-1-2-5gbe-built-in-dock/
+- https://www.cinematography.world/troubadour-studios-named-as-preferred-bidder-to-operate-stirling-studios/
+- https://www.panavision.com/highlights/highlights-detail/panavision-appoints-new-managing-directors-for-asia-pacific-and-south-africa-rental-operations
 
 [返回首页](README.md)
