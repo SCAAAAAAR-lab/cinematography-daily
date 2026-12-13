@@ -1,78 +1,57 @@
 ---
-window_start_utc: 2026-12-11T08:57:39Z
-window_end_utc: 2026-12-12T09:04:17Z
-generated_at_utc: 2026-12-12T09:05:58Z
-report_date: 2026-12-12
-item_count: 5
+window_start_utc: 2026-12-12T09:04:17Z
+window_end_utc: 2026-12-13T09:01:54Z
+generated_at_utc: 2026-12-13T09:03:03Z
+report_date: 2026-12-13
+item_count: 3
 ---
-# 电影摄影日报｜2026-12-12
+# 电影摄影日报｜2026-12-13
 
-采集窗口（UTC）2026-12-11T08:57:39Z 至 2026-12-12T09:04:17Z。本期 5 条。部分原文仅显示日期或相对日期，具体发布时间未确认。
+采集窗口（UTC）2026-12-12T09:04:17Z 至 2026-12-13T09:01:54Z。本期 3 条，ASC 原页未标具体发布时间。
 
 ## 摄影采访与幕后
 
-### 《Ebenezer》用角色负担得起的灯油与蜡烛设计照明
+### 《I Love Boosters》用自制 LED 眩光和微缩模型塑造画面
 
-- **类别、地区及原语种** 摄影指导访谈 · 美国／英国故事背景 · 英文
-- **原题** Clubhouse Conversations — ‘Ebenezer’
-- **来源和日期** ASC Clubhouse Conversations，2026-12-11
-- **摘要与方法** Checco Varese 参考 1840 年代伦敦灯油和蜡烛的价格，决定人物所处空间的光量。制作采用小型索尼摄影机和 Hawk 变形镜头，并提前把受 Technicolor 启发的色彩方案分享给服装与美术组。墓室场景通过改变地板颜色，让反射到演员脸上的光更暖。
-- **价值与局限** 可参考如何把人物处境写进布光，并用布景材质控制反射色。仅依据 ASC 公开简介，未取得字幕或逐字稿，机型、镜头焦段和灯位未确认。
-- **原文** https://theasc.com/video/clubhouse-conversations-ebenezer/
+- **类别、地区及原语种** 摄影指导访谈 · 美国 · 英文
+- **原题** Clubhouse Conversations — ‘I Love Boosters’
+- **来源和日期** ASC Clubhouse Conversations，2026-12-12（未标时刻）
+- **摘要与方法** Natasha Braier 与 Boots Riley 谈到用自制 LED 装置主动制造镜头眩光，为数字影像增加质感。追逐戏结合 1:12 微缩模型、定格动画与 LED 虚拟影棚。百货商场场景则在美术与服装已有的黄、绿色基础上布光。
+- **价值与局限** 可参考如何在拍摄端控制眩光，并让布光与布景色彩协作。本条依据 ASC 公开简介，未获字幕或文字稿，装置结构和微缩场景合成细节未确认。
+- **原文** https://theasc.com/video/clubhouse-conversations-i-love-boosters/
 
-### 《The Dinosaurs》用 3D 打印恐龙头辅助实拍构图
+## 器材与行业
 
-- **类别、地区及原语种** 摄影与视效幕后 · 英国来源 · 英文
-- **原题** Blue-chip cinematography blended with landmark VFX
-- **来源和日期** Cinematography World，2026-12-11
-- **摘要与方法** Amber Cherry Eames 团队按最终设计打印恐龙头，用实体替身确定比例、视线与镜头位置。实景素材拍摄前对镜头做畸变网格测试，再将逐帧机位相关元数据交给视效。棘龙段落在多米尼克拍摄实景底板。
-- **价值与局限** 可参考如何减少实拍与 CG 合成之间的尺度误差。依据制作人员的文字采访，文章未公开完整的镜头标定数据或合成工程。
-- **原文** https://www.cinematography.world/natural-historys-next-evolution-blue-chip-cinematography-blended-with-landmark-vfx/
+### 海南影视科技展回顾，松下模块化摄影机亮相
 
-## 技术、器材与制作流程
+- **类别、地区及原语种** 器材与行业 · 中国 · 中文
+- **原题** 三亚，在光影中重塑城市坐标
+- **来源和日期** 三亚日报，2026-12-13 10:02（北京时间）；松下原始发布 2026-11-17
+- **摘要与方法** 现场回顾记录 LUMIX SHX1 参展，以及尼康与 RED 联合展示。松下 11 月发布稿将 SHX1 定位为紧凑型模块化全画幅电影机。展览也覆盖监看、供电、XR 与动作捕捉。
+- **价值与局限** 此次新增是展后报道。产品发布和展会举行均早于窗口。报道无现场样片或对比测试，未将地方报道所称全球首展视为独立确认。
+- **原文** https://www.sanya.gov.cn/sanyasite/syyw/202612/ad8a20a0af994f0f9465a81546474285.shtml
+- **核对来源** https://news.panasonic.com/global/press/en261117-1
 
-### 670 fps 网球案例用 3:2 全传感器画面交付横竖两个版本
+### 海南岛国际电影节闭幕，《风起之家》获最佳艺术贡献奖
 
-- **类别、地区及原语种** 高速摄影流程 · 奥地利 · 英文
-- **原题** Free High-Speed Filmmaking Course on MZed – Lesson 1: Same-Day Super Slow Motion at 670 fps
-- **来源和日期** CineD，2026-12-11（原文显示 Yesterday）；案例拍摄早于课程发布
-- **摘要与方法** 在室外自然光下，用机械臂搭载 Pixboom Spark，以 4.6K 3:2 全传感器画面拍摄 670 fps RAW，后期分别裁出 16:9 与 9:16。每条素材实际平均约 15 GB，高于预估，卸载数据占用约半小时。
-- **价值与局限** 筹备时可把存储周转时间计入拍摄计划。摘录自公开的课程说明与案例文字，未依据受限课程视频补写。课程由 Pixboom 赞助，CineD 与课程平台有关联，数据属于单次拍摄记录。
-- **原文** https://www.cined.com/free-high-speed-filmmaking-course-mzed-lesson-1-same-day-super-slow-motion-670-fps/
-
-### OPPO 预告双镜头独立相机，17 档为厂商声称
-
-- **类别、地区及原语种** 器材预告 · 中国品牌 · 英文
-- **原题** OPPO Teases a Possible DJI Osmo Pocket Rival – Dual Lenses, 1-Inch Sensor, 17 Stops of Dynamic Range
-- **来源和日期** CineD，2026-12-11（原文显示 Yesterday）；高管预告日期为 12 月 10 日
-- **摘要与方法** 刘作虎预告双镜头、1 英寸传感器与 17 档动态范围。尚未说明哪一支镜头使用该传感器，也未公开焦段、编码、帧率或是否配备云台。
-- **价值与局限** 可跟踪紧凑型视频设备动向。17 档没有测试条件与样片。回查高管原帖遇到访问限制，官网未找到规格公告，已用中文同期报道交叉核对。收录的是本期媒体解读。
-- **原文** https://www.cined.com/oppo-teases-a-possible-dji-osmo-pocket-rival-dual-lenses-1-inch-sensor-17-stops-of-dynamic-range/
-- **核对来源** https://www.ithome.com/1/039/690.htm
-
-### Filmstro 的 Mac 配乐工具可按画面关键帧调整配器
-
-- **类别、地区及原语种** 影视后期 · 英国 · 英文
-- **原题** Filmstro PRO for Mac Released – Adaptive Music with Keyframes in a Native Desktop App
-- **来源和日期** CineD，2026-12-11（原文显示 Yesterday）；厂商首发 2026-11-24
-- **摘要与方法** 独立 Mac 应用允许导入剪辑，用逐帧关键帧控制乐曲的节奏推动、和声层次和力度，并按选定时长生成由开头、循环与结尾组成的版本。
-- **价值与局限** 可将素材库配乐的变化贴合画面节奏。属于厂商功能与媒体实例，本期新增是报道，软件上市早于窗口。CineD 同文提供优惠码。
-- **原文** https://www.cined.com/filmstro-pro-for-mac-desktop-app/
-- **核对来源** https://filmstro.com/blog/filmstro-launches-brand-new-standalone-desktop-app-for-mac-bringing-native-speed-and-frame-accurate-music-editing-back-to-creators/
+- **类别、地区及原语种** 行业 · 中国 · 中文
+- **原题** 第八届海南岛国际电影节“金椰奖”获奖名单揭晓
+- **来源和日期** 南海网／南国都市报，2026-12-12 22:36（北京时间）
+- **摘要与方法** 闭幕公布十项结果。《向往的冒险》获最佳影片，《风起之家》获最佳艺术贡献，《凡人皆如此》获最佳纪录片。
+- **价值与局限** 可用于跟进获奖作品创作幕后。此处为闭幕结果，和此前的入围名单不同。最佳艺术贡献为原奖名，公告未将它列为摄影专项奖或提供拍摄参数。
+- **原文** https://m.hinews.cn/page?m=1&n=2851250&s=1044
 
 ## 来源核验
 
-- 国际查 American Cinematographer、ASC Clubhouse Conversations、Film and Digital Times、CineD。《Ebenezer》合并同题线索，使用 ASC 官方公开简介。SLUG 和 FilmoFilia 候选正文无法打开。本期未核验到可列入的独立器材实测。
-- 法国用法语查 AFC、CNC 并扩查法国电影资料馆和制作媒体。AFC 无法打开。法国电影资料馆 12 月 11 日场记照活动只核对到日程，未确认窗口内新发布的技术正文。
-- 英国用英文查 British Cinematographer、BSC、BFI 并扩查 Cinematography World。已报的《Werwulf》未重复。
-- 中国用中文查中国电影家协会、中国电影报、影视工业网，以及国家电影局、电影节和厂商渠道。电影节开幕转载与李屏宾大师班已报道。本期 OPPO 作为预告收录。
+- 国际查 American Cinematographer、ASC Clubhouse Conversations、Film and Digital Times、CineD 并扩查专业媒体。CineD 首页未能读取，新闻栏目可打开。未核验到可列入的窗口内独立摄影器材实测。Kazakhfilm 候选出自档案栏目，原采访日期未核定。
+- 法国用法语查 AFC、CNC 与法国制片渠道。AFC 未能读取；CNC 可访问。南特摄影工作坊找到的是活动日程，未确认窗口内新发布的幕后或实测正文。
+- 英国用英文查 British Cinematographer、BSC、BFI 并扩查行业媒体。BSC 的《The Adventures of Cliff Booth》线索为活动页面，未核验到符合窗口的文字访谈或新实测。
+- 中国用中文查中国电影家协会、中国电影报、影视工业网，以及电影节、地方报道和厂商渠道。已报的入围名单和开幕信息未重复。闭幕采用可读的南海网报道，部分转载原页无法打开。
 
 ## 已报道原文链接
 
-- https://theasc.com/video/clubhouse-conversations-ebenezer/
-- https://www.cinematography.world/natural-historys-next-evolution-blue-chip-cinematography-blended-with-landmark-vfx/
-- https://www.cined.com/free-high-speed-filmmaking-course-mzed-lesson-1-same-day-super-slow-motion-670-fps/
-- https://www.cined.com/oppo-teases-a-possible-dji-osmo-pocket-rival-dual-lenses-1-inch-sensor-17-stops-of-dynamic-range/
-- https://www.cined.com/filmstro-pro-for-mac-desktop-app/
+- https://theasc.com/video/clubhouse-conversations-i-love-boosters/
+- https://www.sanya.gov.cn/sanyasite/syyw/202612/ad8a20a0af994f0f9465a81546474285.shtml
+- https://m.hinews.cn/page?m=1&n=2851250&s=1044
 
 [返回首页](README.md)
