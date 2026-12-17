@@ -1,67 +1,69 @@
 ---
-window_start_utc: 2026-12-15T08:59:17Z
-window_end_utc: 2026-12-16T09:05:18Z
-generated_at_utc: 2026-12-16T09:06:59Z
-report_date: 2026-12-16
+window_start_utc: 2026-12-16T09:05:18Z
+window_end_utc: 2026-12-17T09:00:26Z
+generated_at_utc: 2026-12-17T09:02:11Z
+report_date: 2026-12-17
 item_count: 4
 ---
-# 电影摄影日报｜2026-12-16
+# 电影摄影日报｜2026-12-17
 
-采集窗口（UTC）2026-12-15T08:59:17Z 至 2026-12-16T09:05:18Z。本期 4 条。部分原文只显示相对日期，具体发布时间未确认。
+采集窗口（UTC）2026-12-16T09:05:18Z 至 2026-12-17T09:00:26Z。本期 4 条。部分原文只显示相对日期，具体发布时间未确认。
 
-## 器材、技术与制作流程
+## 摄影采访与幕后
 
-### Resolve 21.2.2 接入新版 BRAW，支持 FX6 外录文件
+### 《La Gradiva》从实景灯出发，为夜戏保留纪实感
 
-- **类别、地区及原语种** 后期与外录 · 澳大利亚 · 英文
-- **原题** DaVinci Resolve 21.2.2 Released – Nikon Camera Control, Blackmagic RAW 6.1 and Sony FX6 BRAW via Video Assist
-- **来源和日期** CineD，2026-12-15（页面显示 Yesterday，未标时刻）
-- **摘要与方法** 新版 Resolve 纳入 Blackmagic RAW 6.1 SDK，支持索尼 FX6 经 Video Assist 12G HDR 录下的 BRAW，以及松下 SHX1 的 BRAW 文件。FX6 外录路径依赖 Video Assist 3.24。
-- **价值与局限** 对摄影组与后期确认素材交接格式有用。已回查厂商支持中心。媒体未实测不同机型的完整外录链路，BRAW 6.1 与外录机更新早于本次报道。
-- **原文** https://www.cined.com/davinci-resolve-21-2-2-released-nikon-camera-control-blackmagic-raw-6-1-sony-fx6-braw-video-assist/
-- **核对来源** https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
+- **类别、地区及原语种** 创作访谈 · 法国／意大利 · 英文
+- **原题** ‘La Gradiva’: Marine Atlan On Youth, Political Awakening & The Weight Of History [Interview]
+- **来源和日期** The Playlist，2026-12-16 12:50（页面未标时区）
+- **摘要与方法** 导演兼共同摄影 Marine Atlan 与 Pierre Mazoyer 把更多的布光准备放在夜戏。Atlan 在随行观察学生旅行时用小型 DV 拍下派对现场灯光，后来用它作为影片派对戏的参考。港口夜戏也从现场已有光源出发，再调整氛围。白天外景则随天气利用阳光刻画人物。
+- **价值与局限** 可参考如何用勘景录像建立夜戏的光线依据。原文是经编辑的文字采访，未披露灯具、照度或曝光设置。
+- **原文** https://theplaylist.net/marine-atlan-la-gradiva-interview-20261216/
 
-### 富士 ETERNA 55 增加含双电动变焦和 OLED 取景器的套装
+## 器材、测试与制作流程
 
-- **类别、地区及原语种** 摄影器材 · 日本品牌／北美市场 · 英文
-- **原题** FUJIFILM GFX ETERNA 55 Plus Kit Announced – Two GF Power Zooms and VF-GFXC2 Viewfinder in One Box
-- **来源和日期** CineD，2026-12-15（页面显示 Yesterday，未标时刻）
-- **摘要与方法** Plus 套装包含基础机身套件、VF-GFXC2，以及 GF19–35mm 和 GF32–90mm 两支恒定 T3.5 电动变焦。两支镜头覆盖 19–90mm，取景器与原配 5 英寸监视器共用同一机身接口。同期美国 App Store 已可查到 ETERNA ProRemote。
-- **价值与局限** 适合跟踪小组纪录片机位的搭配选择。本期新增是套装与应用可用性，固件 1.20 已在前期报道。已回查官方取景器规格及应用商店，整套发货与售价仍以北美报道为依据。
-- **原文** https://www.cined.com/fujifilm-gfx-eterna-55-plus-kit-announced-two-gf-power-zooms-and-vf-gfxc2-viewfinder-in-one-box/
-- **核对来源** https://www.fujifilm-x.com/en-us/products/accessories/vf-gfxc2/
+### Cartoni HyperRoll 实测，侧置轮组支持贴地机位
 
-### H&Y 将可变 ND、偏振镜和可调转接环合在一起
+- **类别、地区及原语种** 独立媒体器材评测 · 意大利品牌 · 英文
+- **原题** Cartoni HyperRoll Review – A Compact & Versatile Wheeled Camera Platform
+- **来源和日期** CineD，2026-12-16（页面显示 Yesterday，未标时刻）
+- **摘要与方法** 实测作者用可调 NATO 轨、侧置轮组和可拆第三轮变化机位。调整两侧轮高可得倾斜构图，伸缩杆可在狭小空间远端操控，也能让镜头贴近地面。较大的摄影机可能限制俯仰范围。
+- **价值与局限** 适合规划低角度移动或狭小空间的机位。制造商已有较早产品介绍，本期新增为媒体上手评测，未见统一载荷下的稳定度数据。
+- **原文** https://www.cined.com/cartoni-hyperroll-review-a-compact-versatile-wheeled-camera-platform/
+- **核对来源** https://www.cartoni.com/hyperroll/
 
-- **类别、地区及原语种** 镜前滤镜 · 中国香港品牌 · 英文
-- **原题** H&Y RevoRing Mark II Dark Knight Released – 1.5-5 Stop Variable ND and CPL with Built-In Step-Up Ring
-- **来源和日期** CineD，2026-12-15（页面显示 Yesterday）；厂商商品页未标发布日期
-- **摘要与方法** Dark Knight 版覆盖 1.5 至 5 档减光，可装在 67 至 82mm 范围内的常见滤镜螺纹。圆偏振组件可独立旋转，便于分别调整玻璃或水面反光与曝光。
-- **价值与局限** 对需要在多支不同口径镜头间移动滤镜的机组有用。核对了厂商在售选项。超广角暗角、偏色和交叉偏振表现尚无独立对照。
-- **原文** https://www.cined.com/hy-revoring-mark-ii-dark-knight-released-1-5-5-stop-variable-nd-and-cpl-with-built-in-step-up-ring/
-- **核对来源** https://hy-filter.com/products/h-y-revoring-markii-variable-neutral-density-circular-polarizer
+### NANLUX 推出 25°–50° 变焦投影附件
 
-### CineD 发布年度摄影机选评
+- **类别、地区及原语种** 照明附件 · 中国品牌 · 英文
+- **原题** NANLUX BE Mount Projection Attachment 25°–50° Introduced – Zoom Optics, B-Size Gobos and Offset Yoke
+- **来源和日期** CineD，2026-12-16（页面显示 Yesterday，未标时刻）
+- **摘要与方法** 附件兼容 B 型图案片，内置切光片，可选光圈。镜筒可旋转约 100°，剧组可在不转动灯体的情况下改变投影或切光的方向，另有独立调焦控制图案边缘。
+- **价值与局限** 适合在布景上控制窄束投影。97% 光斑均匀度为厂商声称，原文未给透光损失实测。已回查品牌官网，当前入口为首页，具体规格依据媒体打开的报道。
+- **原文** https://www.cined.com/nanlux-be-mount-projection-attachment-25-50-introduced-zoom-b-size-gobos/
+- **核对来源** https://www.nanlux.com/
 
-- **类别、地区及原语种** 器材与行业 · 国际 · 英文
-- **原题** CineD Cameras of the Year 2026 – Sony FX5, Sony a7R VI, Nikon Z70, DJI Osmo Pocket 4P and HONOR Magic9 Pro Max
-- **来源和日期** CineD，2026-12-15（页面显示 Yesterday，未标时刻）
-- **摘要与方法** 编辑部按紧凑电影机、全画幅混合机、APS-C 混合机、综合用途机和手机分组，分别选出 FX5、a7R VI、Z70、Pocket 4P 和 Magic9 Pro Max。可按用途浏览对应机型及该媒体的既有测试入口。
-- **价值与局限** 这是一份媒体分类评选。各机型服务于不同工作方式，榜单本身未提供统一条件下的横向实测。FX5 存储估算和 Pocket 4P 固件不再重复。
-- **原文** https://www.cined.com/cined-cameras-of-the-year-2026-sony-fx5-sony-a7r-vi-nikon-z70-dji-osmo-pocket-4p-and-honor-magic9-pro-max/
+### 富士 X-T6 的线性手动跟焦获得四支 XF 镜头固件更新
+
+- **类别、地区及原语种** 镜头固件 · 日本 · 英文
+- **原题** FUJIFILM XF Lens Firmware 1.10 Released – Smoother Linear Focus Ring on the X-T6
+- **来源和日期** CineD 与富士支持页，2026-12-16
+- **摘要与方法** 四支 XF 镜头获得 1.10 更新。富士说明，在 X-T6 将对焦环设为 LINEAR 后可启用操作改进。XF150–600mm 另有变焦期间的跟焦改善与防抖问题修复。
+- **价值与局限** 线性响应便于重复拉焦。已打开富士 XF56mm 产品更新日志核对启用条件，未对各镜头的响应迟滞或画面抖动做独立测试。
+- **原文** https://www.cined.com/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6/
+- **核对来源** https://www.fujifilm-x.com/en-us/support/download/firmware/lenses/xf56mmf12-r-wr/
 
 ## 来源核验
 
-- 国际查 American Cinematographer、ASC Clubhouse Conversations、Film and Digital Times、CineD 并扩查创作媒体。本期未核验到可列入的新摄影指导访谈或独立器材实测。已报道的太空舱色彩设计与富士固件未重复。
-- 法国用法语查 AFC、CNC 与 Cineuropa。AFC 无法读取，CNC 可访问，本期未核验到合适的法语幕后或技术正文。
-- 英国用英文查 British Cinematographer、BSC、BFI 并扩查专业媒体。《The Belladonna》的摄影指导采访原页无法读取，另一篇可读的主创访谈发布于 10 月。
-- 中国用中文查中国电影家协会、中国电影报、影视工业网，以及厂商和电影节渠道。H&Y 条目采用已打开的英文报道和厂商页。中文汇编中的旧片幕后未凭二手摘要收录。
+- 国际查 American Cinematographer、ASC Clubhouse Conversations、Film and Digital Times、CineD 并扩查创作媒体。ShotDeck 《I Play Rocky》原页未能读取。前期富士 ETERNA 55 套装与《Ebenezer》未重复。
+- 法国用法语查 AFC、CNC、Cineuropa 和制作渠道。AFC 未能读取，CNC 可访问。法国影片《La Gradiva》采用已打开的英文问答。
+- 英国用英文查 British Cinematographer、BSC、BFI 并扩查专业媒体。旧刊和放映日程未作新采访收录。
+- 中国用中文查中国电影家协会、中国电影报、影视工业网，以及厂商与电影节渠道。中国电影报的资料馆修复报道原文未能读取，未用搜索摘要补写。NANLUX 采用已打开的英文专业报道。
 
 ## 已报道原文链接
 
-- https://www.cined.com/davinci-resolve-21-2-2-released-nikon-camera-control-blackmagic-raw-6-1-sony-fx6-braw-video-assist/
-- https://www.cined.com/fujifilm-gfx-eterna-55-plus-kit-announced-two-gf-power-zooms-and-vf-gfxc2-viewfinder-in-one-box/
-- https://www.cined.com/hy-revoring-mark-ii-dark-knight-released-1-5-5-stop-variable-nd-and-cpl-with-built-in-step-up-ring/
-- https://www.cined.com/cined-cameras-of-the-year-2026-sony-fx5-sony-a7r-vi-nikon-z70-dji-osmo-pocket-4p-and-honor-magic9-pro-max/
+- https://theplaylist.net/marine-atlan-la-gradiva-interview-20261216/
+- https://www.cined.com/cartoni-hyperroll-review-a-compact-versatile-wheeled-camera-platform/
+- https://www.cined.com/nanlux-be-mount-projection-attachment-25-50-introduced-zoom-b-size-gobos/
+- https://www.cined.com/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6/
 
 [返回首页](README.md)
