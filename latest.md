@@ -1,68 +1,69 @@
 ---
-window_start_utc: 2026-12-17T09:00:26Z
-window_end_utc: 2026-12-18T09:00:07Z
-generated_at_utc: 2026-12-18T09:01:55Z
-report_date: 2026-12-18
+window_start_utc: 2026-12-18T09:00:07Z
+window_end_utc: 2026-12-19T08:55:50Z
+generated_at_utc: 2026-12-19T08:58:34Z
+report_date: 2026-12-19
 item_count: 4
 ---
-# 电影摄影日报｜2026-12-18
+# 电影摄影日报｜2026-12-19
 
-采集窗口（UTC）2026-12-17T09:00:26Z 至 2026-12-18T09:00:07Z。本期 4 条。部分原文仅显示日期或相对日期，具体发布时间未确认。
+采集窗口（UTC）2026-12-18T09:00:07Z 至 2026-12-19T08:55:50Z。本期 4 条。部分原文只显示日期或相对日期，已注明时间精度。
 
 ## 摄影采访与幕后
 
-### 《La Gradiva》用港口实景的倒影组织离别段落
+### 《沙丘3》以胶片与数字区分记忆和当下
 
-- **类别、地区及原语种** 创作访谈 · 法国／意大利 · 英文
-- **原题** Strange Beauty: Marine Atlan on La Gradiva
-- **来源和日期** The Film Stage，2026-12-17（未标时刻）
-- **摘要与方法** 导演兼共同摄影 Marine Atlan 谈到，她希望托尼乘船离去的段落在视觉上格外鲜明，同时保留情绪的严酷。构图利用实景中的水面倒影、工厂和港口，让人物被大面积的色彩包围。她与共同摄影也以观察演员的表现为取景出发点。
-- **价值与局限** 补充昨日已报的夜戏布光，重点为另一篇原创文字问答中关于港口构图与表演的细节。原文未列焦距、摄影机设置或逐镜调色资料。
-- **原文** https://thefilmstage.com/strange-beauty-marine-atlan-on-la-gradiva/
+- **地区及原语种** 美国／国际 · 英文
+- **原题** EXCLUSIVE: Dune: Part Three cinematographer talks filming Denis Villeneuve's sci-fi epic
+- **来源和原始日期** Digital Trends，2026-12-18（页面标 09:00，未注明时区）
+- **摘要与方法** Linus Sandgren 说，剧组在沙漠对比不同媒介时，发现胶片呈现的颜色更丰富，数字画面则更硬、色调更趋单一。他举例说明，团队以 16mm 拍摄一段记忆，再以数字摄影重拍同一场景，让观众更直接地进入当下。
+- **价值与局限** 格式切换服务于人物感知和叙事时态。色彩差异来自摄影指导对该次测试的描述，采访没有公开曝光、LUT 或测试控制条件。
+- **原文** https://www.digitaltrends.com/movies/dune-part-three-cinematographer-linus-sandgren-exclusive-interview/
 
-### David Bolen 在 Sundance Collab 谈多格式拍摄与纪录片单光源
+### AFC 提名项目的摄影方法，从 iPhone 到 IMAX
 
-- **类别、地区及原语种** 摄影访谈活动 · 美国 · 英文
-- **原题** The Cinematography of PRIMETIME and YOU CAN SEE EVERYTHING with David Bolen
-- **来源和日期** Sundance Collab，活动于 2026-12-17 13:00 PST 举行，活动页未标发布日期
-- **摘要与方法** 主办方简介列出《Primetime》使用监控机与 MiniDV 等多种格式。另一部《You Can See Everything》讨论纪录片现场的即时反应与构图。简介援引联合导演 Nathan Fielder，提到 Bolen 曾用单一光源完成拍摄。
-- **价值与局限** 本期新增是活动及另一部作品的布光线索。《Primetime》此前已报道。仅依据公开活动简介，未取得录像字幕或文字稿，单光源的种类、位置和适用场景未确认。
-- **原文** https://collab.sundance.org/catalog/Spotlight-The-Cinematography-of-PRIMETIME-and-YOU-CAN-SEE-EVERYTHING-with-David-Bolen
+- **地区及原语种** 法国 · 法文
+- **原题** De l’iPhone à l’IMAX, tous les nommés aux Prix AFC 2027
+- **来源和原始日期** Mediakwest，2026-12-18（未标时刻；提名于 12 月 8 日公布）
+- **摘要与方法** 新刊技术报道举了两个例子。Hoyte van Hoytema 在《奥德赛》的 IMAX 摄影机隔音罩旁设置双镜装置，处理摄影机体积与演员对视视线之间的冲突。Jeff Bierman 用 iPhone 17 Pro 在马赛拍摄 Angèle 的夜景音乐录像。
+- **价值与局限** 两个案例可用于思考机器体积如何影响机位与表演，也可比较不同制作条件下的摄影选择。报道没有提供完整装置图、手机曝光数据或对照实测。
+- **原文** https://mediakwest.com/prix-afc-2027-nominations-direction-photo-clip/
+- **核对来源** https://www.kodak.com/en/motion/blog-post/the-odyssey/
 
-## 器材与制作流程
+## 技术与器材
 
-### OWC 双槽读卡器可同时卸载 CFexpress Type A 与 SD
+### Ronin 4D 第三方底板为测距传感器留出视线
 
-- **类别、地区及原语种** 现场数据管理 · 美国 · 英文
-- **原题** OWC Atlas Dual Reader Introduced – CFexpress Type A and SD at Once via USB4
-- **来源和日期** CineD，2026-12-17（原页显示 Yesterday，未标时刻）；核对 OWC 官网
-- **摘要与方法** 读卡器通过一根 USB4 40Gb/s 线连接并取电，可并行读取 CFexpress 4.0 Type A 与 SD UHS-II。OWC 实验室报告的双卡读取峰值约为 1,980 MB/s。
-- **价值与局限** 适合同时处理两类摄影机卡。峰值取自厂商指定卡片和电脑组合，未有独立持续读速验证，实际速度也受主机接口与目标盘制约。
-- **原文** https://www.cined.com/owc-atlas-dual-reader-introduced-cfexpress-type-a-and-sd-at-once-via-usb4/
-- **核对来源** https://www.owc.com/solutions/atlas-dual-reader-for-cfexpress-type-a-sd-cards
+- **地区及原语种** 德国／中国器材生态 · 英文
+- **原题** NIX Ronin 4D Base Plate – Clear ToF Sensors and Forward Mic Mounts
+- **来源和原始日期** CineD，2026-12-18（页面显示 Yesterday）
+- **摘要与方法** NIX 底板采用 Manfrotto 燕尾安装结构，在底部留出开口，按厂商设计可避免挡住 Z 轴稳定系统使用的 ToF 传感器，并把麦克风安装位向前移。
+- **价值与局限** 对需在手持、支撑系统之间切换的 Ronin 4D 团队有参考价值。产品为预购，报道未提供不同高度、地面材质或运动条件下的稳定表现对比。
+- **原文** https://www.cined.com/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts/
+- **核对来源** https://shop.nix-film.com/products/professional-base-plate
 
-### SmallRig 推出面向现场小设备的恒压 AA 与 AAA 锂电池
+### LumaTouch AfterParty 为同一成片生成多画幅交付版本
 
-- **类别、地区及原语种** 录音与时码器材 · 中国品牌 · 英文
-- **原题** SmallRig AA and AAA Rechargeable Lithium Batteries Released – Stable 1.5V Output, USB-C Charging, 8-Slot Charging Case
-- **来源和日期** CineD，2026-12-17（原页显示 Yesterday）；厂商产品页已有较早可见记录
-- **摘要与方法** AA 套装用 USB-C 充电盒同时为八节电池充电。另一系列在 AA 或 AAA 单节电池上提供 USB-C。厂商称其内置电路可在放电期间维持 1.5V 输出。
-- **价值与局限** 与无线发射器、录音机或时码设备供电有关。恒压可能使只靠电压估算电量的设备难以显示剩余电量。未做独立续航或特定设备兼容性实测，本期为新报道。
-- **原文** https://www.cined.com/smallrig-aa-aaa-rechargeable-lithium-batteries-stable-1-5v-usb-c-charging-case/
-- **核对来源** https://www.smallrig.com/aa-rechargeable-lithium-battery-kit-8pcs.html
+- **地区及原语种** 美国／国际 · 英文
+- **原题** LumaTouch AfterParty Released – Platform Prep App Turns One Edit into Versions for YouTube, Instagram, TikTok and More
+- **来源和原始日期** CineD，2026-12-18（页面显示 Yesterday；厂商页未确认首发时刻）
+- **摘要与方法** 软件从已完成的剪辑生成 16:9、4:5 和 9:16 等输出。根据厂商说明，软件可按场景和主体自动重新构图，用户可手工微调，也可制作字幕和缩略图。
+- **价值与局限** 适合考虑横竖版交付的团队。多人同框和画外信息仍需要人工检查，资料没有提供重构图准确率的独立测试。
+- **原文** https://www.cined.com/lumatouch-afterparty-released-platform-prep-app-turns-one-edit-into-versions-for-youtube-instagram-tiktok-and-more/
+- **核对来源** https://luma-touch.com/afterparty/
 
 ## 来源核验
 
-- 国际查 American Cinematographer、ASC Clubhouse Conversations、Film and Digital Times、CineD、Newsshooter 并扩查创作媒体。ASC《Project Hail Mary》及 Fresh Fiction《Dune: Part Three》原文未能打开。本期未核验到可列入的独立器材实测。
-- 法国用法语查 AFC、CNC、Cineuropa 与制作渠道。AFC 未能读取，CNC 可访问，本期采用关于法国项目的英文原创问答。
-- 英国用英文查 British Cinematographer、BSC、BFI 并扩查专业媒体，未核验到符合窗口的新英国摄影访谈或技术正文。
-- 中国用中文查中国电影家协会、中国电影报、影视工业网，以及剧组、厂商、电影节渠道。SmallRig 采用可读行业报道和厂商页交叉核对。上期轮式移动车评测及富士固件未重复。
+- 国际查 American Cinematographer、ASC Clubhouse Conversations、Film and Digital Times、CineD，并扩查采访和器材媒体。本期未纳入独立器材实测。佳能固件已回查厂商资料，能核验的原始报道日期在本期窗口前，未列入。
+- 法国用法语查 AFC、CNC、Cineuropa 和 Mediakwest。AFC 原提名页未能读取，CNC 可访问。收录的是 Mediakwest 新刊技术报道，提名公布属于既有消息。
+- 英国用英文查 British Cinematographer、BSC、BFI 并扩查专业媒体，未核验到符合本期窗口的英国原创摄影采访或技术报道。
+- 中国用中文查中国电影家协会、中国电影报、影视工业网及电影节、剧组和厂商渠道。未核验到符合本期窗口的中文原创条目。Ronin 4D 条目采用德国配件厂商资料与英文报道。
 
 ## 已报道原文链接
 
-- https://thefilmstage.com/strange-beauty-marine-atlan-on-la-gradiva/
-- https://collab.sundance.org/catalog/Spotlight-The-Cinematography-of-PRIMETIME-and-YOU-CAN-SEE-EVERYTHING-with-David-Bolen
-- https://www.cined.com/owc-atlas-dual-reader-introduced-cfexpress-type-a-and-sd-at-once-via-usb4/
-- https://www.cined.com/smallrig-aa-aaa-rechargeable-lithium-batteries-stable-1-5v-usb-c-charging-case/
+- https://www.digitaltrends.com/movies/dune-part-three-cinematographer-linus-sandgren-exclusive-interview/
+- https://mediakwest.com/prix-afc-2027-nominations-direction-photo-clip/
+- https://www.cined.com/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts/
+- https://www.cined.com/lumatouch-afterparty-released-platform-prep-app-turns-one-edit-into-versions-for-youtube-instagram-tiktok-and-more/
 
 [返回首页](README.md)
