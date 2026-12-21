@@ -1,40 +1,33 @@
 ---
-window_start_utc: 2026-12-19T08:55:50Z
-window_end_utc: 2026-12-20T09:03:34Z
-generated_at_utc: 2026-12-20T09:04:37Z
-report_date: 2026-12-20
-item_count: 2
+window_start_utc: 2026-12-20T09:03:34Z
+window_end_utc: 2026-12-21T08:56:18Z
+generated_at_utc: 2026-12-21T08:57:04Z
+report_date: 2026-12-21
+item_count: 1
 ---
-# 电影摄影日报｜2026-12-20
+# 电影摄影日报｜2026-12-21
 
-采集窗口（UTC）2026-12-19T08:55:50Z 至 2026-12-20T09:03:34Z。本期 2 条。
+采集窗口（UTC）2026-12-20T09:03:34Z 至 2026-12-21T08:56:18Z。本期 1 条。
 
-## 拍摄幕后与制作动态
+## 摄影采访与幕后
 
-### 法国电影《43》在康复中心实景拍摄五周
+### 《Dweller》用洞穴实景串起滑雪动作
 
-- **原题** « J’ai vécu un rêve éveillé » : ils racontent le tournage du film « 43 » avec Bérénice Bejo et Artus, dans ce centre de soins près du Mans
-- **地区、语种、来源及原始日期** 法国 · 法文 · Ouest-France，2026-12-19 12:15（当地时间）
-- **摘要、方法与局限** Guillaume Renusson 的剧组在萨尔特省 Sosan 医疗康复中心实景拍摄五周，12 月 18 日在勒芒完成全片拍摄。公开导语和现场照片确认了医疗机构走廊这一拍摄环境，并交代患者与照护人员曾与剧组共处。实景案例可用于思考拍摄动线与日常运营的协调。正文仅向订阅者开放，公开部分没有说明布光、机位或收声做法。
-- **原文** https://www.ouest-france.fr/cinema/jai-vecu-un-reve-eveille-ils-racontent-le-tournage-du-film-43-avec-berenice-bejo-et-artus-dans-ce-centre-de-soins-pres-du-mans-ee10b0bc-fb04-11f1-ac39-07ca3283b1bc
-
-### 青岛两部电影的制作路径，影棚置景与城市实景
-
-- **原题** 青岛影讯快报｜本土参与佳作《师生》口碑不俗，春节档已有两部“青岛造”大片
-- **地区、语种、来源及原始日期** 中国 · 中文 · 青岛日报社／观海新闻，2026-12-19 12:19（当地时间）
-- **摘要、方法与局限** 原创报道回顾《流浪地球3》依托青岛东方影都的影棚和置景设施拍摄，以及《人逢喜事》用约两个月在青岛老城、宴会场地及滨海区域实拍。两者提供了比较科幻棚拍与都市喜剧多地点实拍的制作案例。本文属于新刊报道，取景是既有拍摄经历。原文没有公开棚内摄影、虚拟制作配置或镜头数据。
-- **原文** https://www.guanhai.com.cn/p/488946.html
+- **原题** A Look Underground: Behind the Scenes of ‘Dweller’, Sam Kuch’s Directorial Debut
+- **地区、语种、来源及原始日期** 加拿大／美国 · 英文 · POWDER，2026-12-20 05:14 EST（10:14 UTC）
+- **摘要与拍摄方法** 导演 Sam Kuch 与摄影指导 Aidan Croskrey 在地下实景拍摄奇幻开场，再衔接于库特尼山脉、阿拉斯加楚加奇山脉及惠斯勒拍摄的滑雪段落。开场用巫师眼中的滑雪倒影过渡到片头。Kuch 担任导演及制片，需要在野外拍摄期间协调下一轮取景窗口。
+- **价值与局限** 这个案例展示了如何给运动影像设计叙事入口，也提示洞穴实景需要额外规划灯具和器材运输。原文没有披露灯具型号、曝光数据或倒影的具体实现方式。影片亦服务于 K2 签名滑雪板推广。 本条依据有文字的导演采访，属于新刊幕后报道。
+- **原文** https://www.powder.com/news/sam-kuch-dweller-ski-movie
 
 ## 来源核验
 
-- 国际查 American Cinematographer、ASC Clubhouse Conversations、Film and Digital Times、CineD 和 Newsshooter。Tilta 车拍扩展套件已有较早厂商页面，媒体原文日期为 12 月 18 日，未纳入。TheWrap 的 James Ortiz 访谈发表于本期窗口前。未核验到窗口内可收录的独立器材实测。
-- 法国用法语查 AFC、CNC、Mediakwest，并扩查地方媒体。《43》仅使用 Ouest-France 原页公开部分。
-- 英国用英文查 British Cinematographer、BSC、BFI 并扩查制作报道，未找到符合窗口的英国原创条目。扩查时发现的 Finally Offline 摄影访谈原文无法读取。
-- 中国用中文查中国电影家协会、中国电影报、影视工业网，并扩查地方媒体、影片和器材线索。核对了上一期原文链接和历史日报索引。
+- 国际查 American Cinematographer、ASC Clubhouse Conversations、Film and Digital Times、CineD 和 Newsshooter，并扩查创作媒体。Camera Times 于 12 月 20 日刊出佳能 R5 C 固件报道，文中称美国首发在 12 月 17 日。佳能美国官网确认新增 DM-E10D 麦克风支持，按既有发布处理。未找到本窗口内可收录的独立器材实测。
+- 法国用法语查 AFC、CNC、Mediakwest，并扩查制作渠道。AFC 网站未能读取，未核验到可收录的新法文条目。
+- 英国用英文查 British Cinematographer、BSC、BFI 并扩查制作报道，未核验到符合本期窗口的英国原创采访或技术报道。
+- 中国用中文查中国电影家协会、中国电影报、影视工业网，并扩查剧组、电影节及摄影机技术线索，未核验到符合本期窗口的中文原创摄影条目。
 
 ## 已报道原文链接
 
-- https://www.ouest-france.fr/cinema/jai-vecu-un-reve-eveille-ils-racontent-le-tournage-du-film-43-avec-berenice-bejo-et-artus-dans-ce-centre-de-soins-pres-du-mans-ee10b0bc-fb04-11f1-ac39-07ca3283b1bc
-- https://www.guanhai.com.cn/p/488946.html
+- https://www.powder.com/news/sam-kuch-dweller-ski-movie
 
 [返回首页](README.md)
