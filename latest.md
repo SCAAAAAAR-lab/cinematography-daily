@@ -1,33 +1,33 @@
 ---
-window_start_utc: 2026-12-29T08:58:25Z
-window_end_utc: 2026-12-30T09:05:28Z
-generated_at_utc: 2026-12-30T09:06:22Z
-report_date: 2026-12-30
+window_start_utc: 2026-12-30T09:05:28Z
+window_end_utc: 2026-12-31T09:04:06Z
+generated_at_utc: 2026-12-31T09:04:53Z
+report_date: 2026-12-31
 item_count: 1
 ---
-# 电影摄影日报｜2026-12-30
+# 电影摄影日报｜2026-12-31
 
-采集窗口（UTC）2026-12-29T08:58:25Z 至 2026-12-30T09:05:28Z。本期 1 条。
+采集窗口（UTC）2026-12-30T09:05:28Z 至 2026-12-31T09:04:06Z。本期 1 条。
 
-## 创作幕后与影像工作流程
+## 摄影采访与制作幕后
 
-### 米禾禾如何把《背着电台去长征》的文学剧本拆成镜头指令
+### 是枝裕和版《蓦然回首》以 35mm 胶片在秋田实景拍摄
 
-- **原题** 用AI拍长征，南京女导演与爷爷跨时空重逢
-- **地区、语种、来源及原始日期** 中国 · 中文 · 交汇点新闻／中国江苏网，2026-12-29 20:27（中国标准时间）
-- **摘要与方法** 米禾禾的团队先用约半个月整理和细化约 12 万字的文学剧本，再拆成类似文字分镜的生成指令，逐镜注明景别、视角、人物动作、光线明暗和背景活动。导演查看生成片段并反馈，由团队反复调整。
-- **价值与局限** 案例展示如何把摄影、美术和灯光意图写入生成流程。报道未给出模型参数、跨镜人物一致性指标或交付成本。这是生成影像制作案例，文中未描述相应场景的现场摄影。
-- **原文** https://jsnews.jschina.com.cn/jsyw/202612/t20261229_s6b33a71be4b095f36c6b603a.shtml
+- **原题** The Next Best Picture Podcast – Interview With “Look Back” Filmmaker Hirokazu Kore-eda
+- **地区、语种、来源及原始日期** 日本制作／美国媒体 · 英文 · Next Best Picture，2026-12-30（访谈发布页仅标日期）
+- **摘要与方法** Next Best Picture 的访谈公开简介称，真人版《蓦然回首》使用 35mm 胶片，主要在原作作者藤本树的故乡秋田县仁贺保市取景。胶片与实景是这次改编的两项可核实制作选择。
+- **价值与局限** 公开简介未披露胶片型号、镜头、曝光或布光。未取得节目文字稿或字幕，本条仅整理发布页公开简介。
+- **原文** https://nextbestpicture.com/the-next-best-picture-podcast-interview-with-look-back-filmmaker-hirokazu-kore-eda/
 
 ## 来源核验
 
-- 国际查 American Cinematographer、ASC Clubhouse Conversations、Film and Digital Times、CineD 和 Newsshooter，并扩查采访和器材媒体。Interview 的 James Gray 访谈和 Camera Times 的 Tascam 评测原文未能打开。《Werwulf》候选二手稿未确认采访首发，胶片摄影主题已见于历史索引，未纳入。
-- 法国用法语查 AFC、CNC、Mediakwest，并扩查片场与技术报道。AFC 网站未能读取，其余未核验到可收录的法文新增。
-- 英国用英文查 British Cinematographer、BSC、BFI 并扩查制作渠道，未核验到符合本期窗口的英国原创摄影条目。
-- 中国用中文查中国电影家协会、中国电影报、影视工业网，并扩查剧组、影展及制作渠道。本期收录交汇点新闻的导演采访，已核对上一期原文和历史索引。
+- 国际查 American Cinematographer、ASC Clubhouse Conversations、Film and Digital Times、CineD 和 Newsshooter，并扩查采访和器材媒体，未核验到可收录的独立器材实测或固件更新。
+- 法国用法语查 AFC、CNC、Mediakwest，并扩查地方制作报道。AFC 网站未能读取。《Avis de tempête》敦刻尔克取景报道发表于 12 月 29 日，早于窗口。
+- 英国用英文查 British Cinematographer、BSC、BFI，并扩查制作、摄影棚和器材报道，未核验到符合窗口的英国原创摄影条目。
+- 中国用中文查中国电影家协会、中国电影报、影视工业网，并扩查剧组、影展及制作渠道。中国儒意与腾讯的影视技术服务协议已有 12 月 24 日港交所公告，12 月 30 日报道未列为新增。已核对上一期原文和历史索引。
 
 ## 已报道原文链接
 
-- https://jsnews.jschina.com.cn/jsyw/202612/t20261229_s6b33a71be4b095f36c6b603a.shtml
+- https://nextbestpicture.com/the-next-best-picture-podcast-interview-with-look-back-filmmaker-hirokazu-kore-eda/
 
 [返回首页](README.md)
